@@ -1707,8 +1707,197 @@ html.as-scrolling-results {
   .as-edu-topics button { flex:1 0 auto; padding-inline:9px; }
   .as-edu-card { padding:12px; }
 }
+
+/* The education page and the wider catalog use the same surfaces and controls. */
+.site-surface {
+  --as-accent: #6353d7;
+  --as-line: var(--surface-border, #e5e4f3);
+  --as-card: var(--surface-card, #fff);
+  --as-tint: color-mix(in srgb, var(--as-card) 85%, #9a89ff);
+  --as-soft-tint: color-mix(in srgb, var(--as-card) 96%, #9a89ff);
+  --as-radius: 18px;
+}
+.site-surface .as-education { --edu-accent: var(--as-accent); --edu-line: var(--as-line); --edu-card: var(--as-card); }
+.site-surface :is(.home-hero, .as-edu-hero, .ranking-page-heading, .about-hero, .as-app-profile) {
+  border: 1px solid var(--as-line);
+  border-radius: var(--as-radius);
+  background: linear-gradient(120deg, var(--as-tint), var(--as-soft-tint)) !important;
+  box-shadow: none;
+}
+.site-surface[data-appstreet-view] .home-hero {
+  display: grid;
+  grid-template-columns: minmax(210px, .85fr) minmax(0, 1.5fr);
+  align-items: center;
+  justify-content: stretch;
+  gap: clamp(16px, 3vw, 40px);
+  padding: clamp(18px, 3vw, 36px) !important;
+  min-height: 0 !important;
+  overflow: visible;
+}
+.site-surface .home-hero > .as-hero-backdrop {
+  border-radius: inherit;
+  overflow: hidden;
+  opacity: .33;
+}
+.site-surface[data-appstreet-view] .hero-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: start;
+  margin: 0;
+  min-width: 0;
+}
+.site-surface[data-appstreet-view] .hero-heading {
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  line-height: 1.16;
+  font-weight: 760;
+  margin: 0;
+  letter-spacing: -.015em;
+  overflow-wrap: anywhere;
+}
+.site-surface[data-appstreet-view] .hero-intro .as-catalog-subtitle {
+  display: block !important;
+  margin: 6px 0 0;
+  font-size: .9rem;
+  line-height: 1.45;
+}
+.site-surface[data-appstreet-view] .hero-search-area { width: 100%; min-width: 0; margin: 0; }
+.site-surface[data-appstreet-view] [data-search-toolbar] { margin: 0; }
+.site-surface[data-appstreet-view] .home-search-main {
+  min-height: 50px;
+  min-width: 0;
+  border-radius: 13px;
+  border-color: var(--as-line) !important;
+  box-shadow: none;
+}
+.site-surface .home-search-submit {
+  background: var(--as-accent) !important;
+  border-radius: 9px !important;
+  box-shadow: none !important;
+}
+.site-surface :is(.landing-panel, .landing-mini-panel, .landing-category-card, .as-rank-list li, .app-tile, .need-recommendation-grid > article) {
+  border: 1px solid var(--as-line);
+  border-radius: var(--as-radius);
+  background: var(--as-card) !important;
+  box-shadow: none !important;
+}
+.site-surface :is(.quick-panel, .subcategory-toolbar, .as-rank-tabs, #app-filters, .as-fee-filter, [data-need-recommendations]) {
+  border: 1px solid var(--as-line);
+  border-radius: var(--as-radius);
+  background: var(--as-card) !important;
+  box-shadow: none;
+}
+.site-surface :is(.subcategory-options, .as-rank-tabs) button[aria-pressed=true] {
+  color: var(--surface-text);
+  border-color: #9c90ee;
+  background: var(--as-tint);
+}
+.site-surface :is(.quick-panel, .subcategory-toolbar, .as-rank-tabs) { padding: 9px; }
+.site-surface :is(.app-card-grid, .need-recommendation-grid, .as-rank-list) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 11px;
+}
+.site-surface [data-need-recommendations] { padding: clamp(12px, 1.7vw, 20px); margin-bottom: 20px; }
+.site-surface .need-recommendation-grid > article { background: var(--as-soft-tint) !important; }
+.site-surface .app-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 13px;
+  min-width: 0;
+  padding: 14px;
+}
+.site-surface .app-tile h3 { overflow-wrap: anywhere; }
+.site-surface .as-app-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-self: stretch;
+  gap: 6px;
+}
+.site-surface .as-app-actions > :is(a, button) {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 44px;
+  padding: 5px 7px;
+  border: 1px solid var(--as-line);
+  border-radius: 9px;
+  font-size: .82rem;
+  text-align: center;
+}
+.site-surface .as-app-actions > :first-child, .site-surface .as-primary {
+  color: #fff;
+  background: var(--as-accent);
+}
+.site-surface .as-app-actions [aria-pressed=true] {
+  background: var(--as-tint) !important;
+  border-color: #9c90ee !important;
+}
+.site-surface .ranking-page { max-width: 1150px; margin-inline: auto; }
+.site-surface :is(.ranking-page-heading, .as-rankings) { max-width: none; }
+.site-surface .ranking-page-heading { padding: clamp(16px, 3vw, 30px); }
+.site-surface .as-rank-list { background: transparent; border: 0; }
+.site-surface .as-rank-list button { min-height: 70px; }
+.site-surface .as-rank-tabs button { min-height: 42px; border-radius: 10px; }
+.site-surface :is(.app-info-dialog, .as-compare-dialog, .landing-info-dialog) {
+  border-color: var(--as-line) !important;
+  border-radius: var(--as-radius) !important;
+  box-shadow: 0 10px 34px #1811371f !important;
+}
+.site-surface .app-info-dialog .as-app-profile {
+  padding: clamp(12px, 3vw, 22px);
+  gap: clamp(12px, 2vw, 20px);
+  margin-bottom: 20px;
+}
+.site-surface .as-app-profile h2 { font-size: clamp(1.4rem, 3vw, 2rem); margin-bottom: 7px; }
+.site-surface .app-info-dialog [data-guide] section {
+  min-width: 0;
+  background: var(--as-soft-tint);
+  border: 1px solid var(--as-line);
+  border-radius: 13px;
+  padding: 12px 14px;
+}
+.site-surface :is(.landing-dialog-header, .as-compare-header) { border-color: var(--as-line); }
+@media (max-width: 850px) {
+  .site-surface :is(.app-card-grid, .need-recommendation-grid, .as-rank-list) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .site-surface[data-appstreet-view] .home-hero { grid-template-columns: minmax(0,1fr); gap: 12px; padding: 15px !important; }
+  .site-surface :is(.app-card-grid, .need-recommendation-grid, .as-rank-list) { grid-template-columns: minmax(0,1fr); }
+  .site-surface .as-rank-list button { min-height: 62px; }
+}
+
+.site-surface[data-appstreet-view] .home-hero {
+  width: min(1124px, 100%);
+  margin: 8px auto 20px !important;
+  gap: clamp(12px, 2.3vw, 28px) !important;
+}
+.site-surface[data-appstreet-view] .hero-heading { font-size: clamp(1.55rem, 2.7vw, 2.25rem) !important; }
+.site-surface[data-appstreet-view] .hero-intro .as-catalog-subtitle { font-size: .9rem !important; }
+.site-surface .home-hero > .animated-region { grid-column: 1 / -1; }
+.site-surface .hero-search-hint { display: none; }
+.site-surface .need-guide-card {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  min-height: 0;
+  padding: 14px;
+  gap: 11px;
+  background: var(--as-soft-tint);
+  border: 1px solid var(--as-line);
+  border-radius: var(--as-radius);
+  box-shadow: none;
+}
+.site-surface .need-guide-card::before { display: none; }
+.site-surface .need-guide-card > .landing-glyph { margin: 0; width: 42px; height: 42px; }
+.site-surface .need-guide-card > .landing-glyph svg { width: 27px; height: 27px; }
+.site-surface .need-guide-copy button { background: var(--as-accent); box-shadow: none; border-radius: 9px; }
+@media (max-width: 640px) {
+  .site-surface[data-appstreet-view] .home-hero { gap: 12px !important; }
+}
 </style>
-<link rel="modulepreload" href="/assets/js/appstreet-a0eecd9ff225.js"><link rel="preload" as="fetch" crossorigin href="/assets/data/catalog-core-030fc33e29c03047.json"></head><body><div id="root" aria-busy="true"></div><div id="app-loader" class="app-boot" role="status" aria-live="polite"><div class="app-boot-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" data-boot-brand aria-hidden="true">
+<link rel="modulepreload" href="/assets/js/appstreet-961f0a83193e.js"><link rel="preload" as="fetch" crossorigin href="/assets/data/catalog-core-030fc33e29c03047.json"></head><body><div id="root" aria-busy="true"></div><div id="app-loader" class="app-boot" role="status" aria-live="polite"><div class="app-boot-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" data-boot-brand aria-hidden="true">
  <defs><linearGradient id="street" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7966F5"/><stop offset="1" stop-color="#4336C8"/></linearGradient></defs>
  <rect x="4" y="4" width="120" height="120" rx="32" fill="url(#street)"/>
  <path d="M24 38a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z" fill="#C9C2FF"/>
@@ -1733,4 +1922,4 @@ html.as-scrolling-results {
  win.addEventListener('error',function(event){if(!finished&&event.target&&event.target.tagName==='SCRIPT')fail();},true);
  timer=win.setTimeout(function(){if(!root.firstElementChild)fail();else ready();},20000);
  check();
-})(window,document,"<div class=\"app-boot app-boot-error\" role=\"alert\"><div class=\"app-boot-logo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" data-boot-brand aria-hidden=\"true\">\n <defs><linearGradient id=\"street\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#7966F5\"/><stop offset=\"1\" stop-color=\"#4336C8\"/></linearGradient></defs>\n <rect x=\"4\" y=\"4\" width=\"120\" height=\"120\" rx=\"32\" fill=\"url(#street)\"/>\n <path d=\"M24 38a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z\" fill=\"#C9C2FF\"/>\n <rect x=\"34\" y=\"21\" width=\"58\" height=\"62\" rx=\"9\" fill=\"white\"/>\n <rect x=\"44\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#7561EC\"/>\n <rect x=\"66\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <rect x=\"44\" y=\"54\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <circle cx=\"82\" cy=\"82\" r=\"22\" fill=\"#4336C8\"/>\n <circle cx=\"81\" cy=\"81\" r=\"15\" fill=\"none\" stroke=\"#7CE5CF\" stroke-width=\"8\"/>\n <path d=\"m93 94 14 14\" stroke=\"#7CE5CF\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n </svg>\n</div><strong>网页资源加载失败</strong><span>请检查网络后重新加载，应用资料和历史记录不会被清除。</span><button id=\"retry-boot\" type=\"button\">重新加载</button></div>");</script><script type="module" src="/assets/js/appstreet-entry-4d0861f62cbf.js"></script></body></html>
+})(window,document,"<div class=\"app-boot app-boot-error\" role=\"alert\"><div class=\"app-boot-logo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" data-boot-brand aria-hidden=\"true\">\n <defs><linearGradient id=\"street\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#7966F5\"/><stop offset=\"1\" stop-color=\"#4336C8\"/></linearGradient></defs>\n <rect x=\"4\" y=\"4\" width=\"120\" height=\"120\" rx=\"32\" fill=\"url(#street)\"/>\n <path d=\"M24 38a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z\" fill=\"#C9C2FF\"/>\n <rect x=\"34\" y=\"21\" width=\"58\" height=\"62\" rx=\"9\" fill=\"white\"/>\n <rect x=\"44\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#7561EC\"/>\n <rect x=\"66\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <rect x=\"44\" y=\"54\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <circle cx=\"82\" cy=\"82\" r=\"22\" fill=\"#4336C8\"/>\n <circle cx=\"81\" cy=\"81\" r=\"15\" fill=\"none\" stroke=\"#7CE5CF\" stroke-width=\"8\"/>\n <path d=\"m93 94 14 14\" stroke=\"#7CE5CF\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n </svg>\n</div><strong>网页资源加载失败</strong><span>请检查网络后重新加载，应用资料和历史记录不会被清除。</span><button id=\"retry-boot\" type=\"button\">重新加载</button></div>");</script><script type="module" src="/assets/js/appstreet-entry-2a0f853573f8.js"></script></body></html>
