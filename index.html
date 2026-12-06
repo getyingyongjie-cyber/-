@@ -1459,7 +1459,13 @@ video {
 .site-header { background:transparent !important; }
 .site-surface[data-home-landing] .home-hero {
   border:0; box-shadow:none; display:flex; flex-direction:column;
-  justify-content:center; padding:clamp(28px,5vw,56px) 12px 28px!important; min-height:0!important;
+  /* Keep the homepage search and shortcuts in the first viewport. */
+  --home-header-height:72px;
+  min-height:calc(100vh - var(--home-header-height))!important;
+  min-height:calc(100svh - var(--home-header-height))!important;
+  justify-content:center!important;
+  gap:clamp(16px,3.2vh,36px)!important;
+  padding:clamp(28px,5vw,56px) 12px!important;
 }
 .site-surface[data-home-landing] .hero-heading { font-size:clamp(28px,4vw,46px); letter-spacing:-.025em; }
 .site-surface[data-home-landing] .hero-intro p { display:none; }
@@ -1526,8 +1532,11 @@ aside.comparison-tray {
 [data-home-landing] .quick-questions .scenario-caption,
 [data-home-landing] .hero-hot-searches { display:none!important; }
 [data-home-landing] .quick-questions button > :nth-child(2) { font-size:13px; }
-@media(max-width:480px) {
-  .site-surface[data-home-landing] .home-hero { padding:30px 12px 20px!important; }
+@media(max-width:639px) {
+  .site-surface[data-home-landing] .home-hero {
+    --home-header-height:56px;
+    padding:28px 12px!important;
+  }
 }
 
 [data-home-landing] .quick-questions button > :first-child {
