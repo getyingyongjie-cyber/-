@@ -3,7 +3,8 @@
     { "source": "/category/:slug", "destination": "/index.html" },
     { "source": "/app/:id", "destination": "/index.html" },
     { "source": "/rankings", "destination": "/index.html" },
-    { "source": "/about", "destination": "/index.html" }
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/support", "destination": "/index.html" }
   ],
   "functions": {
     "api/auth/**/*.js": { "maxDuration": 15 },

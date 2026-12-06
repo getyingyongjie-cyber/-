@@ -61,14 +61,14 @@ export function createFeedbackHandler({ fetchImpl = fetch, env = process.env, no
         '应用街反馈建议',
         `署名：${named ? displayName(name.trim()) : '匿名用户'}`,
         `评分：${rating ? rating + '/5' : '未评分'}`,
-        `联系邮箱：${user.email}`,
+        ...(named ? [`联系邮箱：${user.email}`] : []),
         '',
         content.trim()
       ].join('\r\n');
       const encodedBody = Buffer.from(text).toString('base64').match(/.{1,76}/g).join('\r\n');
       const mime = [
         `To: ${RECIPIENT}`,
-        `Reply-To: ${user.email}`,
+        ...(named ? [`Reply-To: ${user.email}`] : []),
         'Subject: =?UTF-8?B?' + Buffer.from('应用街反馈建议').toString('base64') + '?=',
         'MIME-Version: 1.0',
         'Content-Type: text/plain; charset=UTF-8',
