@@ -28,3 +28,14 @@ export function setCookie(res, name, value, maxAge) {
 }
 export function clearCookie(res, name) { setCookie(res, name, '', 0); }
 export function redirect(res, url) { res.statusCode = 303; res.setHeader('Location', url); res.setHeader('Cache-Control', 'no-store'); res.end(); }
+
+export function googlePicture(value) {
+  if (typeof value !== 'string' || value.length > 800) return null;
+  try {
+    const url = new URL(value);
+    if (url.protocol !== 'https:' || url.username || url.password || url.port) return null;
+    return url.hostname.endsWith('.googleusercontent.com') ? url.href : null;
+  } catch {
+    return null;
+  }
+}

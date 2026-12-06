@@ -1459,17 +1459,16 @@ video {
 .site-header { background:transparent !important; }
 .site-surface[data-home-landing] .home-hero {
   border:0; box-shadow:none; display:flex; flex-direction:column;
-  /* Keep the homepage search and shortcuts in the first viewport. */
-  --home-header-height:72px;
-  min-height:calc(100vh - var(--home-header-height))!important;
-  min-height:calc(100svh - var(--home-header-height))!important;
+  /* Leave room for the next section at the bottom of the homepage. */
+  min-height:clamp(400px,68vh,660px)!important;
+  min-height:clamp(400px,68svh,660px)!important;
   justify-content:center!important;
-  gap:clamp(16px,3.2vh,36px)!important;
-  padding:clamp(28px,5vw,56px) 12px!important;
+  gap:clamp(16px,2.8vh,29px)!important;
+  padding:clamp(26px,4vw,42px) 12px!important;
 }
 .site-surface[data-home-landing] .hero-heading { font-size:clamp(28px,4vw,46px); letter-spacing:-.025em; }
 .site-surface[data-home-landing] .hero-intro p { display:none; }
-.site-surface[data-home-landing] .hero-search-area { margin:24px auto 0; width:min(100%,660px); }
+.site-surface[data-home-landing] .hero-search-area { margin:18px auto 0; width:min(100%,760px); }
 .site-surface[data-home-landing] .home-search-main {
   border-radius:20px; box-shadow:0 6px 24px #141e4410; min-height:58px;
 }
@@ -1534,7 +1533,8 @@ aside.comparison-tray {
 [data-home-landing] .quick-questions button > :nth-child(2) { font-size:13px; }
 @media(max-width:639px) {
   .site-surface[data-home-landing] .home-hero {
-    --home-header-height:56px;
+    min-height:clamp(384px,62vh,540px)!important;
+    min-height:clamp(384px,62svh,540px)!important;
     padding:28px 12px!important;
   }
 }
@@ -1759,7 +1759,7 @@ html.as-scrolling-results {
   .as-education .as-edu-book-art { opacity:.22; }
 }
 </style>
-<link rel="modulepreload" href="/assets/js/appstreet-d04820f22799.js"><link rel="preload" as="fetch" crossorigin href="/assets/data/catalog-core-030fc33e29c03047.json"></head><body><div id="root" aria-busy="true"></div><div id="app-loader" class="app-boot" role="status" aria-live="polite"><div class="app-boot-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" data-boot-brand aria-hidden="true">
+<link rel="modulepreload" href="/assets/js/appstreet-5f7676186033.js"><link rel="preload" as="fetch" crossorigin href="/assets/data/catalog-core-030fc33e29c03047.json"></head><body><div id="root" aria-busy="true"></div><div id="app-loader" class="app-boot" role="status" aria-live="polite"><div class="app-boot-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" data-boot-brand aria-hidden="true">
  <defs><linearGradient id="street" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7966F5"/><stop offset="1" stop-color="#4336C8"/></linearGradient></defs>
  <rect x="4" y="4" width="120" height="120" rx="32" fill="url(#street)"/>
  <path d="M24 38a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z" fill="#C9C2FF"/>
@@ -1784,4 +1784,4 @@ html.as-scrolling-results {
  win.addEventListener('error',function(event){if(!finished&&event.target&&event.target.tagName==='SCRIPT')fail();},true);
  timer=win.setTimeout(function(){if(!root.firstElementChild)fail();else ready();},20000);
  check();
-})(window,document,"<div class=\"app-boot app-boot-error\" role=\"alert\"><div class=\"app-boot-logo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" data-boot-brand aria-hidden=\"true\">\n <defs><linearGradient id=\"street\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#7966F5\"/><stop offset=\"1\" stop-color=\"#4336C8\"/></linearGradient></defs>\n <rect x=\"4\" y=\"4\" width=\"120\" height=\"120\" rx=\"32\" fill=\"url(#street)\"/>\n <path d=\"M24 38a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z\" fill=\"#C9C2FF\"/>\n <rect x=\"34\" y=\"21\" width=\"58\" height=\"62\" rx=\"9\" fill=\"white\"/>\n <rect x=\"44\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#7561EC\"/>\n <rect x=\"66\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <rect x=\"44\" y=\"54\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <circle cx=\"82\" cy=\"82\" r=\"22\" fill=\"#4336C8\"/>\n <circle cx=\"81\" cy=\"81\" r=\"15\" fill=\"none\" stroke=\"#7CE5CF\" stroke-width=\"8\"/>\n <path d=\"m93 94 14 14\" stroke=\"#7CE5CF\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n </svg>\n</div><strong>网页资源加载失败</strong><span>请检查网络后重新加载，应用资料和历史记录不会被清除。</span><button id=\"retry-boot\" type=\"button\">重新加载</button></div>");</script><script type="module" src="/assets/js/appstreet-entry-9015aebf2092.js"></script></body></html>
+})(window,document,"<div class=\"app-boot app-boot-error\" role=\"alert\"><div class=\"app-boot-logo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" data-boot-brand aria-hidden=\"true\">\n <defs><linearGradient id=\"street\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#7966F5\"/><stop offset=\"1\" stop-color=\"#4336C8\"/></linearGradient></defs>\n <rect x=\"4\" y=\"4\" width=\"120\" height=\"120\" rx=\"32\" fill=\"url(#street)\"/>\n <path d=\"M24 38a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z\" fill=\"#C9C2FF\"/>\n <rect x=\"34\" y=\"21\" width=\"58\" height=\"62\" rx=\"9\" fill=\"white\"/>\n <rect x=\"44\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#7561EC\"/>\n <rect x=\"66\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <rect x=\"44\" y=\"54\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <circle cx=\"82\" cy=\"82\" r=\"22\" fill=\"#4336C8\"/>\n <circle cx=\"81\" cy=\"81\" r=\"15\" fill=\"none\" stroke=\"#7CE5CF\" stroke-width=\"8\"/>\n <path d=\"m93 94 14 14\" stroke=\"#7CE5CF\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n </svg>\n</div><strong>网页资源加载失败</strong><span>请检查网络后重新加载，应用资料和历史记录不会被清除。</span><button id=\"retry-boot\" type=\"button\">重新加载</button></div>");</script><script type="module" src="/assets/js/appstreet-entry-fa8f5242e45b.js"></script></body></html>
