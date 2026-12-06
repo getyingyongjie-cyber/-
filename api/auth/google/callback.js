@@ -4,11 +4,7 @@ export default async function handler(req, res) {
   const pending = verify(getCookie(req, stateCookieName));
   clearCookie(res, stateCookieName);
   const sameState = pending && req.query?.state === pending.state;
-  const finish = result => {
-    const params = new URLSearchParams({ feedback_auth: result });
-    if (sameState && pending.feedback === true) params.set('feedback', '1');
-    return redirect(res, '/?' + params);
-  };
+  const finish = result => redirect(res, '/?feedback_auth=' + result);
   if (!configured) return finish('not_configured');
   if (!sameState || !req.query?.code) return finish('invalid_state');
   try {

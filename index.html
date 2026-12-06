@@ -1855,8 +1855,72 @@ html.as-scrolling-results {
   .as-education .as-edu-groups .as-edu-card-grid { grid-template-columns:minmax(0,1fr); }
   .brand-mark.appstreet-wordmark { width:110px; height:38px; }
 }
+
+.home-reference-sections :is(.landing-text-link,.landing-panel-link) {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  width:auto;
+  min-height:34px;
+  padding:5px 11px;
+  border:1px solid color-mix(in srgb,var(--landing-accent) 22%,var(--landing-border));
+  border-radius:999px;
+  color:var(--landing-text);
+  background:color-mix(in srgb,var(--landing-accent) 9%,var(--landing-card));
+  font-size:.78rem;
+  font-weight:650;
+  line-height:1.3;
+}
+.home-reference-sections .landing-panel-link { margin-top:10px; }
+.home-reference-sections :is(.landing-text-link,.landing-panel-link) > span {
+  color:var(--landing-accent);
+}
+.home-reference-sections .landing-text-link:hover,
+.landing-ranking-link:is(:hover,:focus-visible) .landing-panel-link {
+  background:color-mix(in srgb,var(--landing-accent) 17%,var(--landing-card));
+  border-color:color-mix(in srgb,var(--landing-accent) 35%,var(--landing-border));
+}
+.feedback-identity-options {
+  min-width:0;
+  padding:0;
+  border:0;
+  margin:16px 0;
+}
+.feedback-identity-options legend { margin-bottom:8px; font-weight:650; }
+.feedback-identity-options > div { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.feedback-identity-options label {
+  display:flex;
+  gap:8px;
+  align-items:center;
+  padding:8px 10px;
+  min-height:42px;
+  border:1px solid color-mix(in srgb,currentColor 19%,transparent);
+  border-radius:10px;
+  cursor:pointer;
+}
+.feedback-identity-options label:has(input:checked) {
+  background:color-mix(in srgb,#8170ef 16%,transparent);
+  border-color:#897ae1;
+}
+.feedback-identity-options input { accent-color:#7563df; }
+.account-profile-avatar .account-avatar-image { object-fit:cover; }
+.account-avatar-sync {
+  justify-self:center;
+  font-size:12px;
+  color:inherit;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+@media (max-width:639px) {
+  .home-reference-sections :is(.landing-text-link,.landing-panel-link) {
+    min-height:32px;
+    padding:4px 8px;
+    font-size:.72rem;
+  }
+}
 </style>
-<link rel="modulepreload" href="/assets/js/appstreet-bf49379838e9.js"><link rel="preload" as="fetch" crossorigin href="/assets/data/catalog-core-030fc33e29c03047.json"></head><body><div id="root" aria-busy="true"></div><div id="app-loader" class="app-boot" role="status" aria-live="polite"><div class="app-boot-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" data-boot-brand aria-hidden="true">
+<link rel="modulepreload" href="/assets/js/appstreet-c4bf33f7fe68.js"><link rel="preload" as="fetch" crossorigin href="/assets/data/catalog-core-030fc33e29c03047.json"></head><body><div id="root" aria-busy="true"></div><div id="app-loader" class="app-boot" role="status" aria-live="polite"><div class="app-boot-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" data-boot-brand aria-hidden="true">
  <defs><linearGradient id="street" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7966F5"/><stop offset="1" stop-color="#4336C8"/></linearGradient></defs>
  <rect x="4" y="4" width="120" height="120" rx="32" fill="url(#street)"/>
  <path d="M24 38a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z" fill="#C9C2FF"/>
@@ -1881,4 +1945,4 @@ html.as-scrolling-results {
  win.addEventListener('error',function(event){if(!finished&&event.target&&event.target.tagName==='SCRIPT')fail();},true);
  timer=win.setTimeout(function(){if(!root.firstElementChild)fail();else ready();},20000);
  check();
-})(window,document,"<div class=\"app-boot app-boot-error\" role=\"alert\"><div class=\"app-boot-logo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" data-boot-brand aria-hidden=\"true\">\n <defs><linearGradient id=\"street\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#7966F5\"/><stop offset=\"1\" stop-color=\"#4336C8\"/></linearGradient></defs>\n <rect x=\"4\" y=\"4\" width=\"120\" height=\"120\" rx=\"32\" fill=\"url(#street)\"/>\n <path d=\"M24 38a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z\" fill=\"#C9C2FF\"/>\n <rect x=\"34\" y=\"21\" width=\"58\" height=\"62\" rx=\"9\" fill=\"white\"/>\n <rect x=\"44\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#7561EC\"/>\n <rect x=\"66\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <rect x=\"44\" y=\"54\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <circle cx=\"82\" cy=\"82\" r=\"22\" fill=\"#4336C8\"/>\n <circle cx=\"81\" cy=\"81\" r=\"15\" fill=\"none\" stroke=\"#7CE5CF\" stroke-width=\"8\"/>\n <path d=\"m93 94 14 14\" stroke=\"#7CE5CF\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n </svg>\n</div><strong>网页资源加载失败</strong><span>请检查网络后重新加载，应用资料和历史记录不会被清除。</span><button id=\"retry-boot\" type=\"button\">重新加载</button></div>");</script><script type="module" src="/assets/js/appstreet-entry-dd1c1be1868b.js"></script></body></html>
+})(window,document,"<div class=\"app-boot app-boot-error\" role=\"alert\"><div class=\"app-boot-logo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" data-boot-brand aria-hidden=\"true\">\n <defs><linearGradient id=\"street\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#7966F5\"/><stop offset=\"1\" stop-color=\"#4336C8\"/></linearGradient></defs>\n <rect x=\"4\" y=\"4\" width=\"120\" height=\"120\" rx=\"32\" fill=\"url(#street)\"/>\n <path d=\"M24 38a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z\" fill=\"#C9C2FF\"/>\n <rect x=\"34\" y=\"21\" width=\"58\" height=\"62\" rx=\"9\" fill=\"white\"/>\n <rect x=\"44\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#7561EC\"/>\n <rect x=\"66\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <rect x=\"44\" y=\"54\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <circle cx=\"82\" cy=\"82\" r=\"22\" fill=\"#4336C8\"/>\n <circle cx=\"81\" cy=\"81\" r=\"15\" fill=\"none\" stroke=\"#7CE5CF\" stroke-width=\"8\"/>\n <path d=\"m93 94 14 14\" stroke=\"#7CE5CF\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n </svg>\n</div><strong>网页资源加载失败</strong><span>请检查网络后重新加载，应用资料和历史记录不会被清除。</span><button id=\"retry-boot\" type=\"button\">重新加载</button></div>");</script><script type="module" src="/assets/js/appstreet-entry-7361f2410f58.js"></script></body></html>
