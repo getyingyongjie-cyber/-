@@ -1921,7 +1921,7 @@ html.as-scrolling-results {
   }
 }
 </style>
-<link rel="modulepreload" href="/assets/js/appstreet-0e753dcadca6.js"><link rel="preload" as="fetch" crossorigin href="/assets/data/catalog-core-3e5d5ebeb7a8e6fa.json"><style>
+<link rel="modulepreload" href="/assets/js/appstreet-d4ba17e5be15.js"><link rel="preload" as="fetch" crossorigin href="/assets/data/catalog-core-3e5d5ebeb7a8e6fa.json"><style>
 .as-education .as-edu-groups .as-edu-actions { display:flex; gap:8px; }
 .as-education .as-edu-groups .as-edu-actions :is(a,button) { flex:1; min-width:0; min-height:38px; }
 .as-education .as-edu-group-heading { margin-bottom:10px; }
@@ -1986,6 +1986,59 @@ button:not(:where(#app-filters *, .as-edu-toolbar *)) { border-radius:12px; }
 @media(max-width:639px) {
   .header-font-control, .header-font-control > button { min-width:128px; }
 }
+</style><style id="dec7-settings-alignment">/* One family controls the page, controls, portal menus and detail dialogs. */
+.site-surface,.site-surface :is(button,input,select,textarea,a,h1,h2,h3,h4,p,strong,small),.app-info-dialog {font-family:var(--navigator-font)!important;}
+#font-options > button {font-family:var(--font-preview)!important;}
+.header-font-control,.header-font-control > button {min-width:144px;max-width:none;flex-shrink:0;}
+.header-font-control > button {white-space:nowrap;}
+.landing-bottom-grid {align-items:stretch;}
+.landing-bottom-grid > .landing-mini-panel {display:flex;flex-direction:column;min-width:0;}
+.landing-bottom-grid .landing-mini-heading {min-height:70px;flex-shrink:0;}
+.landing-bottom-grid .landing-mini-row {min-height:82px;flex:0 0 82px;box-sizing:border-box;}
+.landing-bottom-grid .landing-mini-copy {min-width:0;}
+.landing-bottom-grid .landing-mini-copy strong {display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;}
+.landing-bottom-grid .landing-mini-copy small {display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;}
+.landing-bottom-grid .landing-panel-link {margin-top:auto;align-self:flex-start;min-height:38px;display:inline-flex;align-items:center;gap:8px;}
+.landing-bottom-grid .landing-panel-link::before {content:"";display:block;min-height:18px;}
+.landing-bottom-grid .feedback-carousel {--review-row-height:82px;margin-top:0;display:flex;flex-direction:column;}
+.landing-bottom-grid .feedback-display-note {min-height:20px;margin:0 0 12px;}
+.landing-bottom-grid .feedback-roll-window {height:calc(6 * var(--review-row-height) - 32px);}
+.landing-bottom-grid .feedback-write-link {margin-top:auto;}
+.recent-page {max-width:1180px;margin:26px auto 48px;padding:0 14px;color:var(--surface-text);}
+.recent-page-heading {display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:24px;}
+.recent-page-heading h1 {font-size:clamp(26px,4vw,38px);font-weight:750;}
+.recent-page-heading p {margin-top:9px;color:var(--surface-muted);line-height:1.7;}
+.recent-page-heading button,.recent-page-tools input,.recent-page-tools select {border:1px solid var(--surface-border);background:var(--surface-card);border-radius:12px;padding:10px 14px;}
+.recent-page-tools {display:flex;gap:16px;align-items:center;margin-bottom:24px;}
+.recent-page-tools input {flex:1;min-width:0;}
+.recent-page-tools label {display:flex;gap:10px;align-items:center;}
+.recent-app-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+.recent-app-card {display:flex;flex-direction:column;min-width:0;background:var(--surface-card);border:1px solid var(--surface-border);border-radius:18px;padding:20px;}
+.recent-app-info {display:flex;align-items:center;gap:12px;text-align:start;min-width:0;}
+.recent-app-info > span {min-width:0;}
+.recent-app-info strong {font-size:18px;overflow-wrap:anywhere;}
+.recent-app-info small {display:block;margin-top:5px;color:var(--surface-muted);}
+.recent-app-description {font-size:14px;line-height:1.75;margin:16px 0 12px;color:var(--surface-muted);}
+.recent-app-price {font-size:13px;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;color:var(--surface-muted);}
+.recent-app-actions {margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.recent-app-actions :is(a,button) {padding:10px 8px;border:1px solid var(--surface-border);border-radius:12px;text-align:center;line-height:1.5;}
+.recent-app-actions a {background:#6254d8;color:white;border-color:#6254d8;}
+.recent-app-actions button[aria-pressed=true] {background:#eeeafe;color:#5140c9;border-color:#9184ed;}
+.as-cost-original {margin-top:10px;}
+.as-cost-original summary {cursor:pointer;color:var(--surface-muted);}
+@media(min-width:768px){.landing-bottom-grid .landing-panel-link {margin-block-start:auto;} .landing-bottom-grid > section {padding-bottom:22px;}}
+@media(max-width:900px){.recent-app-grid {grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:767px){.landing-bottom-grid .landing-panel-link {margin-top:18px;} .recent-page-heading {align-items:flex-start;}.recent-page-heading button {white-space:nowrap;}}
+@media(max-width:639px){.recent-app-grid {grid-template-columns:1fr;}.recent-page-tools {flex-direction:column;align-items:stretch;}.recent-page-tools label {justify-content:space-between;}.recent-page-heading{flex-direction:column;}.landing-bottom-grid .feedback-roll-window{height:calc(6 * var(--review-row-height) - 32px);}}
+@media(prefers-reduced-motion:no-preference){.recent-page{animation:appstreet-category-enter 230ms ease both;}.recent-app-info,.recent-app-actions :is(a,button){transition:transform 150ms,background-color 150ms;}.recent-app-info:active,.recent-app-actions :is(a,button):active{transform:scale(.98);}}
+.feedback-list-page .feedback-roll-window {height:auto;overflow:visible;}
+.feedback-list-page .feedback-roll-track {animation:none;transform:none;}
+.feedback-list-page .feedback-example-row {height:auto;min-height:100px;padding:18px 0;}
+.feedback-list-page .feedback-example-copy p {display:block;-webkit-line-clamp:unset;overflow:visible;}
+/* Keep six complete reviews visible; no line is clipped behind the footer. */
+.landing-bottom-grid .feedback-roll-window {height:calc(6 * var(--review-row-height));}
+.landing-bottom-grid .feedback-carousel {margin-bottom:18px;}
+.recent-app-description {display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
 </style></head><body><div id="root" aria-busy="true"></div><div id="app-loader" class="app-boot" role="status" aria-live="polite"><div class="app-boot-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" data-boot-brand aria-hidden="true">
  <defs><linearGradient id="street" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7966F5"/><stop offset="1" stop-color="#4336C8"/></linearGradient></defs>
  <rect x="4" y="4" width="120" height="120" rx="32" fill="url(#street)"/>
@@ -2011,4 +2064,4 @@ button:not(:where(#app-filters *, .as-edu-toolbar *)) { border-radius:12px; }
  win.addEventListener('error',function(event){if(!finished&&event.target&&event.target.tagName==='SCRIPT')fail();},true);
  timer=win.setTimeout(function(){if(!root.firstElementChild)fail();else ready();},20000);
  check();
-})(window,document,"<div class=\"app-boot app-boot-error\" role=\"alert\"><div class=\"app-boot-logo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" data-boot-brand aria-hidden=\"true\">\n <defs><linearGradient id=\"street\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#7966F5\"/><stop offset=\"1\" stop-color=\"#4336C8\"/></linearGradient></defs>\n <rect x=\"4\" y=\"4\" width=\"120\" height=\"120\" rx=\"32\" fill=\"url(#street)\"/>\n <path d=\"M24 38a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z\" fill=\"#C9C2FF\"/>\n <rect x=\"34\" y=\"21\" width=\"58\" height=\"62\" rx=\"9\" fill=\"white\"/>\n <rect x=\"44\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#7561EC\"/>\n <rect x=\"66\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <rect x=\"44\" y=\"54\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <circle cx=\"82\" cy=\"82\" r=\"22\" fill=\"#4336C8\"/>\n <circle cx=\"81\" cy=\"81\" r=\"15\" fill=\"none\" stroke=\"#7CE5CF\" stroke-width=\"8\"/>\n <path d=\"m93 94 14 14\" stroke=\"#7CE5CF\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n </svg>\n</div><strong>网页资源加载失败</strong><span>请检查网络后重新加载，应用资料和历史记录不会被清除。</span><button id=\"retry-boot\" type=\"button\">重新加载</button></div>");</script><script type="module" src="/assets/js/appstreet-entry-e67e72cf00ec.js"></script></body></html>
+})(window,document,"<div class=\"app-boot app-boot-error\" role=\"alert\"><div class=\"app-boot-logo\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" data-boot-brand aria-hidden=\"true\">\n <defs><linearGradient id=\"street\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#7966F5\"/><stop offset=\"1\" stop-color=\"#4336C8\"/></linearGradient></defs>\n <rect x=\"4\" y=\"4\" width=\"120\" height=\"120\" rx=\"32\" fill=\"url(#street)\"/>\n <path d=\"M24 38a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H32a8 8 0 0 1-8-8Z\" fill=\"#C9C2FF\"/>\n <rect x=\"34\" y=\"21\" width=\"58\" height=\"62\" rx=\"9\" fill=\"white\"/>\n <rect x=\"44\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#7561EC\"/>\n <rect x=\"66\" y=\"32\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <rect x=\"44\" y=\"54\" width=\"14\" height=\"14\" rx=\"4\" fill=\"#A89AF5\"/>\n <circle cx=\"82\" cy=\"82\" r=\"22\" fill=\"#4336C8\"/>\n <circle cx=\"81\" cy=\"81\" r=\"15\" fill=\"none\" stroke=\"#7CE5CF\" stroke-width=\"8\"/>\n <path d=\"m93 94 14 14\" stroke=\"#7CE5CF\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n </svg>\n</div><strong>网页资源加载失败</strong><span>请检查网络后重新加载，应用资料和历史记录不会被清除。</span><button id=\"retry-boot\" type=\"button\">重新加载</button></div>");</script><script type="module" src="/assets/js/appstreet-entry-ce6dd69af77d.js"></script></body></html>

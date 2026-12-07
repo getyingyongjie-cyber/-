@@ -4,7 +4,9 @@
     { "source": "/app/:id", "destination": "/index.html" },
     { "source": "/rankings", "destination": "/index.html" },
     { "source": "/about", "destination": "/index.html" },
-    { "source": "/support", "destination": "/index.html" }
+    { "source": "/support", "destination": "/index.html" },
+    { "source": "/new-apps", "destination": "/index.html" },
+    { "source": "/feedback", "destination": "/index.html" }
   ],
   "functions": {
     "api/auth/**/*.js": { "maxDuration": 15 },
