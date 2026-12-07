@@ -2,8 +2,7 @@ import { origin, getCookie, verify, signed, setCookie } from './auth/_shared.js'
 
 const RECIPIENT = 'getyingyongjie@gmail.com';
 const COOLDOWN_COOKIE = 'appstreet_feedback_cooldown';
-const compoundSurnames = ['欧阳', '司马', '上官', '诸葛', '夏侯', '东方', '皇甫', '尉迟', '公孙', '慕容', '令狐', '司徒', '司空', '南宫'];
-const displayName = name => (compoundSurnames.find(s => name.startsWith(s)) || Array.from(name)[0] || '') + '****';
+const displayName = name => name.trim();
 
 // Visitors use the existing sign-in cookie. Only the site owner's account sends email.
 export function createFeedbackHandler({ fetchImpl = fetch, env = process.env, now = Date.now } = {}) {
