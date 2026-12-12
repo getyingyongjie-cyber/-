@@ -1,0 +1,963 @@
+[
+  {
+    "name": "Muse",
+    "url": "https://muse.ai/",
+    "publisher": "Meta Platforms, Inc.",
+    "market": "international",
+    "group": "workflow",
+    "summaryZh": "Meta 的个人 AI 智能体，通过独立云端电脑、浏览器和经授权的应用连接处理持续任务，可用文字或语音安排资料搜集、日程整理与后续跟进，并查看执行记录。",
+    "summaryEn": "Delegate ongoing personal tasks to Meta’s agent using its cloud computer, browser and authorized app connections.",
+    "zh": {
+      "use": "面向希望把一项任务持续交给助手跟进的人，可以说明目标、期限和允许使用的资料，再让 Muse 在独立的云端电脑中浏览网站、整理信息或处理已连接的日历与邮件。任务进行时可补充要求、查看进度，并在重要动作前确认执行内容。",
+      "pros": "将对话、任务执行和持续跟进放在同一个入口，适合需要多次检索、整理与提醒的个人事务。独立云端工作环境能减少来回切换网页的操作；用户可以按实际任务选择连接器，而不是一开始就连接全部账户。执行记录和权限撤销入口也有助于检查助手做过什么，以及后续是否还需要继续授权。明确安排检查节点和交付格式，也便于在任务进行中及时纠正方向。",
+      "cons": "能够操作工具不代表能够可靠理解所有目标，网页变化、登录验证和资料缺失都可能中断任务。涉及发信、购物或修改账户等操作，应逐项检查对象与内容。授权连接的可用范围、年龄要求和服务地区需以当前账户为准；结果、引用与执行状态仍须核对，不能把助手显示完成直接视为实际事务已经办妥。涉及外部操作时，尤其应先确认收件对象、修改范围与是否可以撤回。"
+    },
+    "en": {
+      "use": "Delegate ongoing personal tasks to Meta’s agent using its cloud computer, browser and authorized app connections. Define the goal, permitted sources, deadline and expected deliverable before starting. Review the execution history and intermediate output, then refine the task in small steps instead of assuming the first generated result has completed every requirement.",
+      "pros": "Delegate ongoing personal tasks to Meta’s agent using its cloud computer, browser and authorized app connections. Useful when a task spans several searches, applications or rounds of revision. Keeping the background and output together can reduce repetitive copying and make it easier to review progress against the original goal. Specify acceptance criteria and inspect the actual artifact, not just the assistant’s completion message. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Connected accounts, authentication challenges and changing websites can interrupt execution. Check permissions before allowing external actions, and verify sources, dates, figures and final artifacts yourself. Usage limits, service eligibility and billing depend on the current account and edition; trial access is not a promise of permanent unrestricted use. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "App Store 官方条目标注免费下载及应用内购买，部分功能或权益另外收费；当前费用与适用地区请查看 Meta 官方商店页面。",
+      "en": "The official App Store listing is free to download with in-app purchases; some features or entitlements cost extra.",
+      "url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/ee/55/b6ee550f-a246-6058-95a9-12451f7da794/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+    "iconIdentitySource": "https://apps.apple.com/us/app/muse-from-meta/id6760173601?uo=4",
+    "iconWidth": 512,
+    "iconHeight": 512
+  },
+  {
+    "name": "ChatGPT Dots",
+    "url": "https://chatgpt.com/dots",
+    "publisher": "OpenAI",
+    "market": "international",
+    "group": "workflow",
+    "summaryZh": "OpenAI 的持续任务助手，可在独立云端环境中围绕目标处理资料、使用已连接的工作应用并持续跟进，适合需要保留任务背景的研究、整理和工作协作。",
+    "summaryEn": "Maintain ongoing goals with an OpenAI agent that uses a cloud workspace and connected work applications.",
+    "zh": {
+      "use": "将需要持续推进的工作说明给 Dot，例如追踪一组资料、汇总项目变化或准备后续行动。为任务提供明确范围、交付格式和可访问的工作应用，之后可以继续补充条件、检查产出和调整执行方向。它侧重持续目标，而不是仅完成一次普通聊天回答。",
+      "pros": "持续保留任务目标有助于减少每次重新介绍背景的重复操作，适合围绕同一项目多次查资料和整理信息。云端环境和应用连接让任务能够围绕已有工作材料展开；明确输入资料、截止时间和输出模板后，也更容易检查每个阶段是否符合要求。对于长线工作，持续交互比一次性长提示更便于逐步纠偏。明确安排检查节点和交付格式，也便于在任务进行中及时纠正方向。",
+      "cons": "访问资格取决于当前推出范围、支持地区和工作区配置，不能把普通 ChatGPT 账户都视为自动获得使用权限。已连接应用的权限、资料完整性和管理员设置会影响执行能力；自动分析可能遗漏新信息或误判优先级。上线、发送与重要修改前仍应人工审阅，计费与使用上限也应单独查看 Dot 当前的官方说明。涉及外部操作时，尤其应先确认收件对象、修改范围与是否可以撤回。"
+    },
+    "en": {
+      "use": "Maintain ongoing goals with an OpenAI agent that uses a cloud workspace and connected work applications. Define the goal, permitted sources, deadline and expected deliverable before starting. Review the execution history and intermediate output, then refine the task in small steps instead of assuming the first generated result has completed every requirement.",
+      "pros": "Maintain ongoing goals with an OpenAI agent that uses a cloud workspace and connected work applications. Useful when a task spans several searches, applications or rounds of revision. Keeping the background and output together can reduce repetitive copying and make it easier to review progress against the original goal. Specify acceptance criteria and inspect the actual artifact, not just the assistant’s completion message. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Connected accounts, authentication challenges and changing websites can interrupt execution. Check permissions before allowing external actions, and verify sources, dates, figures and final artifacts yourself. Usage limits, service eligibility and billing depend on the current account and edition; trial access is not a promise of permanent unrestricted use. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "paid",
+      "zh": "当前官方帮助页列明合资格的 Business 方案及工作区开放条件，Dot 还有独立计费安排；不能把普通 ChatGPT 免费账户视为已包含，具体启用与账单以工作区说明为准。",
+      "en": "Current official help specifies eligible Business plans and workspace availability, with separate Dot billing arrangements. Ordinary free ChatGPT access does not establish eligibility.",
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://openai.com/favicon.svg",
+    "iconIdentitySource": "https://chatgpt.com/dots",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "Claude Duet",
+    "url": "https://claude.com/product/claude-duet",
+    "publisher": "Anthropic",
+    "market": "international",
+    "group": "workflow",
+    "summaryZh": "Anthropic 的个人 AI 助手，通过独立虚拟电脑、浏览器及经授权的工作应用持续处理日常任务，可用于邮件与日程整理、资料跟进和主动工作简报。",
+    "summaryEn": "Use Anthropic’s personal assistant for ongoing briefs, scheduling and connected-app tasks in a separate virtual computer.",
+    "zh": {
+      "use": "围绕每天反复处理的事务设置目标和资料范围，例如汇总关注的信息、检查已连接的日历或准备工作简报。可以通过 Claude Duet 应用与助手交互，查看任务进展并修改偏好；对需要继续推进的事项，应明确希望何时提醒以及哪些动作必须先征求确认。",
+      "pros": "主动跟进和独立工作环境适合减少重复查看不同应用的操作，尤其适合资料来源固定、需要持续更新的个人工作流。与一次性生成摘要相比，明确设置目标后更方便持续检查变化，并根据实际反馈调整助手行为。账户连接和任务上下文也让简报能够围绕已有材料组织，减少从零介绍背景的时间。明确安排检查节点和交付格式，也便于在任务进行中及时纠正方向。",
+      "cons": "服务国家和账户方案有明确限制，不同订阅、团队设置与地区的可用范围可能不同；后台任务和主动检查也会计入相应使用额度。助手可能误读邮件语气、漏掉重要条件或错误估计紧急程度。连接工作账户之前应确认授权范围，自动准备的内容、时间安排与外部操作需审阅后再采用，不能当作保证准确的真人助理。涉及外部操作时，尤其应先确认收件对象、修改范围与是否可以撤回。"
+    },
+    "en": {
+      "use": "Use Anthropic’s personal assistant for ongoing briefs, scheduling and connected-app tasks in a separate virtual computer. Define the goal, permitted sources, deadline and expected deliverable before starting. Review the execution history and intermediate output, then refine the task in small steps instead of assuming the first generated result has completed every requirement.",
+      "pros": "Use Anthropic’s personal assistant for ongoing briefs, scheduling and connected-app tasks in a separate virtual computer. Useful when a task spans several searches, applications or rounds of revision. Keeping the background and output together can reduce repetitive copying and make it easier to review progress against the original goal. Specify acceptance criteria and inspect the actual artifact, not just the assistant’s completion message. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Connected accounts, authentication challenges and changing websites can interrupt execution. Check permissions before allowing external actions, and verify sources, dates, figures and final artifacts yourself. Usage limits, service eligibility and billing depend on the current account and edition; trial access is not a promise of permanent unrestricted use. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "paid",
+      "zh": "需要受支持的 Claude 付费方案，后台检查和任务计入相应使用额度；支持国家与团队开通条件另有限制。",
+      "en": "Requires a supported paid Claude plan; background checks and tasks count toward the applicable usage allowance and regional eligibility applies.",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://claude.com/icon.svg",
+    "iconIdentitySource": "https://claude.com/product/claude-duet",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "Manus",
+    "url": "https://manus.im/",
+    "publisher": "Manus AI",
+    "market": "international",
+    "group": "workflow",
+    "summaryZh": "以任务执行为核心的 AI 智能体，可将自然语言需求拆为检索、分析和制作步骤，用于研究报告、演示文稿、网页及其他可检查的工作成果。",
+    "summaryEn": "Run multi-step research, analysis, slide and website tasks with an agent that produces reviewable work artifacts.",
+    "zh": {
+      "use": "提供目标、已有文件和交付要求后，让 Manus 规划并推进多步骤任务，例如收集公开资料后形成报告，或围绕主题制作演示与网页初稿。执行过程中可以查看步骤、补充限制并检查生成文件；交付前应再次确认内容是否完整覆盖最初提出的每个要求。",
+      "pros": "将搜索、代码执行和内容制作串联在同一任务中，适合需要从资料走到实际产出的工作。能查看任务过程，便于发现检索方向或交付形式是否偏离；明确给出样例、字段和验收条件后，也更容易继续修改已有结果。对于跨越多个工具的任务，可以减少手动复制资料和重复描述需求的操作。明确安排检查节点和交付格式，也便于在任务进行中及时纠正方向。",
+      "cons": "复杂任务会消耗更多积分，生成时间与实际费用取决于执行步骤，不应只按对话次数估算。登录、外部网站限制和工具失败都可能使任务停住，生成网页也不等于经过安全与兼容性检查。报告中的数字、引用和结论，演示中的结构与版式，都需要逐项复核；免费额度、付费权益及积分有效期应查看当前官方规则。涉及外部操作时，尤其应先确认收件对象、修改范围与是否可以撤回。"
+    },
+    "en": {
+      "use": "Run multi-step research, analysis, slide and website tasks with an agent that produces reviewable work artifacts. Define the goal, permitted sources, deadline and expected deliverable before starting. Review the execution history and intermediate output, then refine the task in small steps instead of assuming the first generated result has completed every requirement.",
+      "pros": "Run multi-step research, analysis, slide and website tasks with an agent that produces reviewable work artifacts. Useful when a task spans several searches, applications or rounds of revision. Keeping the background and output together can reduce repetitive copying and make it easier to review progress against the original goal. Specify acceptance criteria and inspect the actual artifact, not just the assistant’s completion message. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Connected accounts, authentication challenges and changing websites can interrupt execution. Check permissions before allowing external actions, and verify sources, dates, figures and final artifacts yourself. Usage limits, service eligibility and billing depend on the current account and edition; trial access is not a promise of permanent unrestricted use. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "有免费积分使用入口；更高任务额度和会员权益需付费，复杂任务按实际执行消耗积分，订阅及补充积分有各自有效期。",
+      "en": "Free credits are available; subscriptions provide more usage, with task-dependent credit consumption and expiry rules.",
+      "url": "https://manus.im/help/credits",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://manus.im/icon.svg?icon.2kbcs13ndm9it.svg",
+    "iconIdentitySource": "https://manus.im/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "Genspark",
+    "url": "https://www.genspark.ai/",
+    "publisher": "MainFunc",
+    "market": "international",
+    "group": "workflow",
+    "summaryZh": "将 AI 搜索、研究和文档制作集中在一个工作区，可围绕资料生成演示文稿、表格与文档，并使用不同智能体推进需要多步完成的任务。",
+    "summaryEn": "Research topics and create slides, spreadsheets and documents within a multi-agent AI workspace.",
+    "zh": {
+      "use": "输入目标和资料后，可用研究与制作工具整理信息，再继续生成演示、文档或表格初稿。适合需要从公开检索进入内容输出的场景，也可围绕已有文件反复修改。开始前应明确数据时间、引用范围和交付格式，避免生成看似完整但偏离实际要求的成果。",
+      "pros": "研究和多种办公产出放在同一工作区，适合反复使用相同资料制作不同形式内容的人。可以先检查检索结果，再把有用信息整理进文档，减少在多个窗口之间手工搬运文字的步骤。按任务选择合适智能体，并保留可检查的来源与修改要求，也便于比较不同生成结果是否真正解决了问题。明确安排检查节点和交付格式，也便于在任务进行中及时纠正方向。",
+      "cons": "免费账户的积分、存储和导出权限有单独限制，能在网页中生成内容并不代表可以免费下载文件。检索结果和智能体输出仍可能出现来源不匹配、数字错误或图表解释不完整的情况。生成演示和表格后应核对引用、公式、页序与版式；实际额度、模型与可用功能会随套餐调整，不能把体验权益当作长期无限使用。涉及外部操作时，尤其应先确认收件对象、修改范围与是否可以撤回。"
+    },
+    "en": {
+      "use": "Research topics and create slides, spreadsheets and documents within a multi-agent AI workspace. Define the goal, permitted sources, deadline and expected deliverable before starting. Review the execution history and intermediate output, then refine the task in small steps instead of assuming the first generated result has completed every requirement.",
+      "pros": "Research topics and create slides, spreadsheets and documents within a multi-agent AI workspace. Useful when a task spans several searches, applications or rounds of revision. Keeping the background and output together can reduce repetitive copying and make it easier to review progress against the original goal. Specify acceptance criteria and inspect the actual artifact, not just the assistant’s completion message. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Connected accounts, authentication challenges and changing websites can interrupt execution. Check permissions before allowing external actions, and verify sources, dates, figures and final artifacts yourself. Usage limits, service eligibility and billing depend on the current account and edition; trial access is not a promise of permanent unrestricted use. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "免费账户提供有限积分与存储，官方说明免费方案不能下载或导出；付费 Plus、Pro 等提供更高额度及对应导出权益。",
+      "en": "Free access has limited credits and storage and does not include downloading or exporting. Paid plans add allowances and export entitlements.",
+      "url": "https://www.genspark.ai/helpcenter/membership-plans",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/2c/cb/812ccb73-793a-a365-d2ad-6c6a8ead8f4d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "iconIdentitySource": "https://apps.apple.com/us/app/genspark-ai-workspace/id6739554054?uo=4",
+    "iconWidth": 512,
+    "iconHeight": 512
+  },
+  {
+    "name": "Monica",
+    "url": "https://monica.im/",
+    "publisher": "BUTTERFLY EFFECT PTE. LTD.",
+    "market": "international",
+    "group": "assistant",
+    "summaryZh": "面向网页、浏览器扩展和桌面移动设备的 AI 助手，提供对话、搜索、网页摘要、写作改写和 PDF 阅读工具，适合在浏览资料时随手处理文字任务。",
+    "summaryEn": "Chat, search, summarize webpages, rewrite text and read PDFs through an assistant available across browser and app surfaces.",
+    "zh": {
+      "use": "浏览网页或打开文档时，可以让 Monica 帮助提炼重点、解释选中内容、比较表达或整理草稿。它也提供独立聊天与多种文件工具，适合把阅读和写作交替进行的日常任务。提供明确的文本范围、读者对象和输出格式，通常比直接要求总结全部资料更容易检查结果。",
+      "pros": "多个常见文字任务集中在侧栏与应用入口中，适合不希望为每项小任务都切换网站的用户。对照原文查看摘要、翻译与改写，便于保持阅读上下文；同一问题也可根据当前可用模型继续追问。对于网页研究和邮件草稿，可以先缩小处理范围，再逐步修改，减少重复复制整篇材料的操作。建议先处理一小段内容，再决定是否扩展到整份材料或更多网页。",
+      "cons": "不同模型、文件工具与高级功能消耗的额度可能不同，免费安装扩展不等于全部模型和长文档处理都免费。网页内容提取可能遗漏图片、表格或登录后信息，摘要也可能忽略重要条件。应检查引用、翻译含义和原始文档，并留意扩展访问网页的授权范围；不宜把第三方聚合服务的权益等同于模型厂商的独立订阅。涉及重要判断时，应保留原始材料和核对过程，不要只保存最终一句回答。"
+    },
+    "en": {
+      "use": "Chat, search, summarize webpages, rewrite text and read PDFs through an assistant available across browser and app surfaces. Provide the relevant passage, document or task context, then request a focused explanation, summary or draft. Compare the response with the original material and continue refining the wording and scope before using it in a real message or document.",
+      "pros": "Chat, search, summarize webpages, rewrite text and read PDFs through an assistant available across browser and app surfaces. Combines related reading and writing steps so that you can keep working with the same context. It is most useful when you can explain the audience, format and purpose and judge the result yourself. Working on selected passages makes omissions easier to spot than requesting one broad summary of everything. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Models can misread context or produce plausible but inaccurate statements. Webpage extraction, scanned documents and complex tables may lose information. Review citations, names and numbers, and check what data you may upload. Free allowances, advanced models and file tools can have separate limits; an aggregator subscription does not automatically include a provider’s independent subscription. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "基础功能有免费额度；高级模型、更多用量和部分文件及创作工具需要付费方案，按实际模型与功能扣除额度。",
+      "en": "Basic access has free allowances; advanced models, greater usage and some document or creative tools require paid plans.",
+      "url": "https://www.monica.im/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a7/12/60a7128e-4cea-ed06-6628-5c5525721c59/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+    "iconIdentitySource": "https://apps.apple.com/us/app/monica-ai-ultimate-ai-assist/id6450770590?uo=4",
+    "iconWidth": 512,
+    "iconHeight": 512
+  },
+  {
+    "name": "Sider",
+    "url": "https://sider.ai/",
+    "publisher": "Vidline Inc.",
+    "market": "international",
+    "group": "assistant",
+    "summaryZh": "以浏览器 AI 侧栏为主要入口，结合网页阅读、PDF 问答、摘要和写作，并提供工作资料库及智能体功能，适合边看原文边处理信息的工作方式。",
+    "summaryEn": "Read webpages and PDFs beside an AI browser sidebar, then summarize, ask questions and draft text without losing the source context.",
+    "zh": {
+      "use": "在浏览网页、阅读 PDF 或处理文字时，通过 Sider 侧栏选择需要分析的内容，再请求解释、摘要或改写。对于较长任务，可以把资料组织到可用的工作空间中，再围绕明确问题继续追问。比较结果时应同时查看原文，以确认助手是否遗漏了上下文与限定条件。",
+      "pros": "原文和助手位于同一浏览窗口，适合需要反复查阅材料的人，减少在独立聊天页面之间切换的操作。选择局部文字再提问，也更容易知道回答依据来自哪里。多种阅读与写作入口便于从解释概念逐步过渡到形成草稿；对于重复任务，明确范围和格式后更容易维持一致的输出要求。建议先处理一小段内容，再决定是否扩展到整份材料或更多网页。",
+      "cons": "基础与高级积分、文件大小和部分功能权限分别受套餐限制，模型切换也可能改变实际消耗。侧栏只能处理能够访问和提取到的内容，复杂网页、扫描 PDF 或动态表格可能需要额外整理。生成结论和改写不能直接替代原始依据核对；浏览器扩展涉及页面访问权限，应按实际任务控制授权，并在提交工作文件前确认可否上传。涉及重要判断时，应保留原始材料和核对过程，不要只保存最终一句回答。"
+    },
+    "en": {
+      "use": "Read webpages and PDFs beside an AI browser sidebar, then summarize, ask questions and draft text without losing the source context. Provide the relevant passage, document or task context, then request a focused explanation, summary or draft. Compare the response with the original material and continue refining the wording and scope before using it in a real message or document.",
+      "pros": "Read webpages and PDFs beside an AI browser sidebar, then summarize, ask questions and draft text without losing the source context. Combines related reading and writing steps so that you can keep working with the same context. It is most useful when you can explain the audience, format and purpose and judge the result yourself. Working on selected passages makes omissions easier to spot than requesting one broad summary of everything. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Models can misread context or produce plausible but inaccurate statements. Webpage extraction, scanned documents and complex tables may lose information. Review citations, names and numbers, and check what data you may upload. Free allowances, advanced models and file tools can have separate limits; an aggregator subscription does not automatically include a provider’s independent subscription. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "免费账户有基础积分及受限工具额度；高级模型、更多文件处理与较高用量需要相应付费计划。",
+      "en": "Free accounts receive basic credits and limited tool usage; advanced models and higher allowances require an eligible paid plan.",
+      "url": "https://sider.ai/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/71/39/f57139f1-87e3-fcff-a513-179a790dcf8d/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+    "iconIdentitySource": "https://apps.apple.com/us/app/sider-chat-work-with-all-ai/id6446394143?uo=4",
+    "iconWidth": 512,
+    "iconHeight": 512
+  },
+  {
+    "name": "Gamma",
+    "url": "https://gamma.app/",
+    "publisher": "Gamma Tech, Inc.",
+    "market": "international",
+    "group": "presentation",
+    "summaryZh": "通过自然语言和已有资料制作演示文稿、文档与网页的 AI 设计工具，可先生成内容结构与卡片版式，再修改主题、图文组织和展示方式。",
+    "summaryEn": "Create editable presentations, documents and websites from prompts or existing material, then refine their structure and visual themes.",
+    "zh": {
+      "use": "输入主题、提纲或导入已有材料，先生成演示与文档结构，再逐页检查内容、调整主题和图文比例。适合课程讲解、项目介绍与汇报初稿，也可以将内容以网页方式分享。制作时应先决定受众和信息顺序，再检查生成布局是否适合实际演讲或阅读场景。",
+      "pros": "从内容组织到视觉排版衔接较紧密，适合希望快速得到可修改初稿、再继续完善的人。卡片形式便于重新排列章节和比较不同主题，比从空白页逐个安排文本框更容易起步。导入已有内容后，也可把重点放在结构和解释是否清楚；共享网页与导出文档则能覆盖不同交付方式，具体权限以套餐为准。保留可编辑版本，便于后续更新内容并统一整套材料的表达方式。",
+      "cons": "自动布局不一定符合学校、企业或客户的指定模板，导出为演示文件后也可能需要重新检查字体、留白和分页。AI 生成的事实、图片与引用仍需审核，免费版在生成额度和品牌标记等方面有限制。高级模型、品牌设置与更高用量属于相应付费计划；正式展示前应在目标设备打开成品，检查媒体、格式和可读性。交付之前应在目标软件与设备上重新打开成品，确认导出结果保持可读。"
+    },
+    "en": {
+      "use": "Create editable presentations, documents and websites from prompts or existing material, then refine their structure and visual themes. Start from a clear outline and identify the audience and delivery format. Generate a draft, then review each section or diagram, revise the wording and layout, and open the exported result on the device or application that will actually be used.",
+      "pros": "Create editable presentations, documents and websites from prompts or existing material, then refine their structure and visual themes. Provides a practical starting point for turning existing ideas into visual explanations. Comparing generated structures can help refine the order and hierarchy of information before spending time on detailed design. Keep the editable source and review whether every part supports the intended explanation, rather than choosing only by visual appearance. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Automatic layouts may not match a required organizational template. Check the meaning of diagrams, factual claims, image rights, typography and export behavior before sharing. Free plans can limit credits, branding or output formats; advanced exports and custom branding may require payment. A generated visual is not a substitute for reviewing the underlying information. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "有免费计划，可制作及导出基础内容；去品牌、高级模型、自定义品牌与更高生成额度等依相应付费方案提供。",
+      "en": "A free plan supports basic creation and export; branding controls, advanced models and higher generation allowances depend on paid plans.",
+      "url": "https://gamma.app/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/d7/0f/a0d70fa9-57ea-5ba1-a028-d9d3406232e4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "iconIdentitySource": "https://apps.apple.com/us/app/gamma-ai-slides-design/id6768404578?uo=4",
+    "iconWidth": 512,
+    "iconHeight": 512
+  },
+  {
+    "name": "Napkin AI",
+    "url": "https://www.napkin.ai/",
+    "publisher": "Napkin AI",
+    "market": "international",
+    "group": "presentation",
+    "summaryZh": "把文字内容转换为流程图、关系图、思维导图及其他说明性视觉素材，可继续调整图形、颜色与标签，适合为文档和演示补充易理解的示意图。",
+    "summaryEn": "Turn written explanations into editable diagrams, flowcharts and other visuals for documents and presentations.",
+    "zh": {
+      "use": "粘贴一段需要解释的内容，先让 Napkin 提议合适的视觉结构，再选择并修改图中的层级、标签与颜色。适合把流程、概念关系和分组信息做成插图，随后放入报告、课程材料或演示中。应先明确图形要表达的逻辑，而不是只按生成图是否好看来挑选。",
+      "pros": "从已有文字直接开始，适合已经有内容、但不擅长从零画示意图的人。多个视觉方案便于比较同一信息怎样表达更清楚，编辑标签和颜色也有助于配合现有文档风格。对于概念说明和流程梳理，可以先生成可讨论的图，再与同事一起修正，比先追求复杂绘图工具的全部功能更容易进入实际内容。保留可编辑版本，便于后续更新内容并统一整套材料的表达方式。",
+      "cons": "它擅长解释性视觉，不应替代要求严格坐标、比例或公式的专业制图工具。生成图可能改变原文的因果关系、遗漏分支或把并列内容画成上下级，需要逐项检查。免费额度和导出格式受套餐限制，矢量、演示格式及去品牌等权限可能需要付费；用于正式材料前还要核对文字准确性、图例含义与缩小后的可读性。交付之前应在目标软件与设备上重新打开成品，确认导出结果保持可读。"
+    },
+    "en": {
+      "use": "Turn written explanations into editable diagrams, flowcharts and other visuals for documents and presentations. Start from a clear outline and identify the audience and delivery format. Generate a draft, then review each section or diagram, revise the wording and layout, and open the exported result on the device or application that will actually be used.",
+      "pros": "Turn written explanations into editable diagrams, flowcharts and other visuals for documents and presentations. Provides a practical starting point for turning existing ideas into visual explanations. Comparing generated structures can help refine the order and hierarchy of information before spending time on detailed design. Keep the editable source and review whether every part supports the intended explanation, rather than choosing only by visual appearance. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Automatic layouts may not match a required organizational template. Check the meaning of diagrams, factual claims, image rights, typography and export behavior before sharing. Free plans can limit credits, branding or output formats; advanced exports and custom branding may require payment. A generated visual is not a substitute for reviewing the underlying information. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "免费计划有周积分与基础 PNG、PDF 导出；更多积分、SVG 或 PPT 导出、去品牌及品牌设置等依付费方案提供。",
+      "en": "Free access includes weekly credits and basic PNG/PDF exports; more credits, SVG/PPT export and branding features depend on paid plans.",
+      "url": "https://www.napkin.ai/pricing/",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://www.napkin.ai/apple-touch-icon.png?v=2",
+    "iconIdentitySource": "https://www.napkin.ai/",
+    "iconWidth": 1024,
+    "iconHeight": 1024
+  },
+  {
+    "name": "Skywork",
+    "url": "https://skywork.ai/",
+    "publisher": "SKYWORK AI PTE. LTD.",
+    "market": "international",
+    "group": "workflow",
+    "summaryZh": "以 AI 工作区和智能体为核心，围绕资料研究制作文档、演示、表格与网页，并提供持续任务和连接工作应用的入口，适合从需求推进到内容初稿。",
+    "summaryEn": "Use workspace agents to research material and build documents, slides, spreadsheets and websites around a task.",
+    "zh": {
+      "use": "为任务提供背景、文件和交付格式，让 Skywork 先整理资料，再生成对应的文档、演示或表格。对反复执行的工作，可根据当前提供的连接与定时功能设置持续任务。开始前应明确任务范围和检查节点，避免一次加入太多不相关要求而难以判断执行是否正确。",
+      "pros": "资料处理和多种办公内容生成放在同一工作区，适合围绕同一主题准备不同交付物的人。能够按任务组织输入和输出，便于持续修改已有成果，减少反复复制背景资料的操作。若先确定结构、引用与验收要求，也可以把生成过程拆成多个可检查阶段，让研究方向和最终格式更容易逐步对齐。明确安排检查节点和交付格式，也便于在任务进行中及时纠正方向。",
+      "cons": "任务消耗与计算过程有关，长研究和多次修改可能使积分使用高于预期。试用、订阅及额外积分的有效期与可用功能需分别核对，公开入口不保证显示登录后的具体价格。生成的文档、网页和表格还应检查来源、公式、交互与版式，连接外部应用后也要确认权限；不能仅凭显示任务完成就认为成品已经经过专业审查。涉及外部操作时，尤其应先确认收件对象、修改范围与是否可以撤回。"
+    },
+    "en": {
+      "use": "Use workspace agents to research material and build documents, slides, spreadsheets and websites around a task. Define the goal, permitted sources, deadline and expected deliverable before starting. Review the execution history and intermediate output, then refine the task in small steps instead of assuming the first generated result has completed every requirement.",
+      "pros": "Use workspace agents to research material and build documents, slides, spreadsheets and websites around a task. Useful when a task spans several searches, applications or rounds of revision. Keeping the background and output together can reduce repetitive copying and make it easier to review progress against the original goal. Specify acceptance criteria and inspect the actual artifact, not just the assistant’s completion message. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Connected accounts, authentication challenges and changing websites can interrupt execution. Check permissions before allowing external actions, and verify sources, dates, figures and final artifacts yourself. Usage limits, service eligibility and billing depend on the current account and edition; trial access is not a promise of permanent unrestricted use. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "官方条款允许免费或积分使用，并另设付费订阅与积分；免费试用不等于永久无限额度，具体套餐价格、积分和权益需在账户中查看。",
+      "en": "Official terms distinguish free or credit-based access from paid subscriptions and credits. Trial access is limited; current prices and entitlements are shown in the account.",
+      "url": "https://static.skywork.ai/fe/skywork-site-assets/html/agreement/TermsService.html",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/33/af/7c33af05-4cf6-c3e5-b4cc-a00816a63275/AppIcon-Global-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+    "iconIdentitySource": "https://apps.apple.com/us/app/skywork/id6746783105?uo=4",
+    "iconWidth": 512,
+    "iconHeight": 512
+  },
+  {
+    "name": "OpenAI Codex",
+    "url": "https://openai.com/codex/",
+    "publisher": "OpenAI",
+    "market": "international",
+    "group": "coding",
+    "summaryZh": "OpenAI 的编程智能体，可在终端、编辑器及云端工作环境中阅读代码、修改文件、运行命令和检查实现，适合围绕真实项目推进开发与修复任务。",
+    "summaryEn": "Read and modify project files, run commands and validate coding tasks through OpenAI’s terminal, editor and cloud agent surfaces.",
+    "zh": {
+      "use": "向 Codex 提供项目目标、现有代码和明确验收要求，让它阅读相关文件、提出并实施修改，再运行项目允许的检查。适合解释代码、修复问题和实现有具体边界的功能。对于较大改动，应分阶段核对差异、测试与运行结果，保留可回退的版本，而不是只看生成说明。",
+      "pros": "围绕项目文件执行任务，便于把代码解释、实现修改和验证步骤衔接起来，适合已有仓库与开发流程的人。能检查差异并继续修正，使讨论更容易落在实际实现上。不同运行入口覆盖终端、编辑器与云端场景，可以根据工作方式选择；给出清晰测试命令和项目约定后，也能减少重复说明环境的操作。保存变更记录也有助于审查、回退和后续维护，避免只保留生成后的文件。",
+      "cons": "生成代码仍可能引入逻辑错误、依赖问题或安全缺陷，运行命令和外部访问受当前环境及授权限制。检查通过不代表所有真实用户场景都已覆盖，部署与账户操作也应单独验证。ChatGPT 方案内用量和 API 密钥计费不是同一套权益；免费入口通常有额度限制，超出用量或独立 API 消耗需按官方规则另外判断。涉及部署、密钥和生产数据的步骤应单独核实，避免把本地成功等同于线上可用。"
+    },
+    "en": {
+      "use": "Read and modify project files, run commands and validate coding tasks through OpenAI’s terminal, editor and cloud agent surfaces. Open the relevant repository, describe the expected behavior and provide project conventions and acceptance checks. Review the proposed changes, run the project’s actual tests and inspect the resulting behavior. Keep a reversible version and handle larger changes as separate verifiable tasks.",
+      "pros": "Read and modify project files, run commands and validate coding tasks through OpenAI’s terminal, editor and cloud agent surfaces. Repository context helps connect explanations, edits and command execution to the actual code instead of isolated snippets. Clear error logs and test commands can reduce repeated setup explanations. Iterating on a concrete diff makes it easier to evaluate whether a change respects the existing architecture and fixes the intended behavior without losing unrelated functionality. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Generated code can contain logic errors, unsafe dependencies or untested edge cases. Tool permissions and credentials constrain what the agent can actually do. Successful commands do not prove every real user flow works, so inspect diffs and validate deployment separately. Included subscription allowances, external APIs, bring-your-own keys and hosted compute may follow different billing rules. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "官方列出免费及多种 ChatGPT 方案的相应额度，较高用量与功能随方案变化；API 密钥使用另按 API 规则计费。",
+      "en": "Included allowances vary across free and paid ChatGPT plans; API-key usage is billed separately under API rules.",
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://openai.com/favicon.svg",
+    "iconIdentitySource": "https://openai.com/codex/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "Claude Code",
+    "url": "https://claude.com/product/claude-code",
+    "publisher": "Anthropic",
+    "market": "international",
+    "group": "coding",
+    "summaryZh": "Anthropic 的编程智能体，可通过终端、编辑器和其他官方入口理解代码库、编辑文件、运行工具与处理版本差异，适合围绕项目上下文完成开发任务。",
+    "summaryEn": "Use Anthropic’s coding agent to inspect repositories, edit files and run development tools through terminal and editor workflows.",
+    "zh": {
+      "use": "在项目目录中说明希望修复的问题或实现的行为，让 Claude Code 阅读相关代码、定位影响范围并修改文件。可以要求它解释差异、执行测试和继续处理失败项。对于涉及多个模块的工作，明确项目约定、允许命令和验收标准，有助于把任务推进到能够实际检查的结果。",
+      "pros": "将代码库上下文与工具执行结合，适合需要在已有工程中迭代，而不是只获取代码片段的人。可以围绕变更差异继续讨论，也能把阅读、实现和验证串成较连贯的过程。终端与编辑器入口便于融入现有开发习惯；提供项目说明和可靠测试后，更容易发现生成修改是否符合原有结构与约束。保存变更记录也有助于审查、回退和后续维护，避免只保留生成后的文件。",
+      "cons": "可执行命令并不意味着每次修改都正确，模型仍可能误解需求、遗漏边界条件或使用不适合项目的依赖。执行权限、联网与账户认证会影响任务能否完成，不能把工具运行过当作交付已经验证。通常需要相应 Claude 订阅或 Console 等受支持计费方式，第三方模型平台的用量也有独立规则；上线前应审查代码、测试和配置。涉及部署、密钥和生产数据的步骤应单独核实，避免把本地成功等同于线上可用。"
+    },
+    "en": {
+      "use": "Use Anthropic’s coding agent to inspect repositories, edit files and run development tools through terminal and editor workflows. Open the relevant repository, describe the expected behavior and provide project conventions and acceptance checks. Review the proposed changes, run the project’s actual tests and inspect the resulting behavior. Keep a reversible version and handle larger changes as separate verifiable tasks.",
+      "pros": "Use Anthropic’s coding agent to inspect repositories, edit files and run development tools through terminal and editor workflows. Repository context helps connect explanations, edits and command execution to the actual code instead of isolated snippets. Clear error logs and test commands can reduce repeated setup explanations. Iterating on a concrete diff makes it easier to evaluate whether a change respects the existing architecture and fixes the intended behavior without losing unrelated functionality. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Generated code can contain logic errors, unsafe dependencies or untested edge cases. Tool permissions and credentials constrain what the agent can actually do. Successful commands do not prove every real user flow works, so inspect diffs and validate deployment separately. Included subscription allowances, external APIs, bring-your-own keys and hosted compute may follow different billing rules. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "paid",
+      "zh": "通常需 Claude 订阅或受支持的 Console 等计费账户；通过其他模型平台使用时按其规则计费，工具安装本身不代表模型调用免费。",
+      "en": "Normally requires an eligible Claude subscription or billed Console account; supported external provider usage follows its own billing rules.",
+      "url": "https://code.claude.com/docs/en/overview",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://claude.com/icon.svg",
+    "iconIdentitySource": "https://claude.com/product/claude-code",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "Google Antigravity",
+    "url": "https://antigravity.google/",
+    "publisher": "Google",
+    "market": "international",
+    "group": "coding",
+    "summaryZh": "Google 的智能体开发平台，提供开发应用、命令行与 IDE 等入口，用于安排代码实现、工具调用和浏览器验证，适合需要检查执行过程的开发工作。",
+    "summaryEn": "Build and verify agent-assisted development tasks using Google’s app, CLI, IDE and browser-capable workflows.",
+    "zh": {
+      "use": "围绕一个具体开发目标提供代码、资料和预期结果，再由智能体规划实现并运行可用工具。可以把代码修改与浏览器检查结合，查看任务输出后继续调整。实际使用前应确认当前入口、模型权限与项目环境，明确哪些命令允许执行，以及需要怎样的测试证据才能算完成。",
+      "pros": "开发任务和执行结果能够围绕同一目标组织，适合需要从实现继续走到检查的用户。不同入口便于按已有工作习惯接入项目，工具与浏览器能力也能减少手动复制页面状态的步骤。若把复杂目标拆成能够独立验证的小任务，可以更容易识别问题来自需求、代码还是环境，并在检查结果上继续迭代。保存变更记录也有助于审查、回退和后续维护，避免只保留生成后的文件。",
+      "cons": "平台、模型和具体入口的可用范围会随版本及地区变化，免费基础额度并不等于所有模型、后台任务和计算资源无限使用。代码与浏览器检查都可能遗漏边界情况，智能体也可能误操作不该修改的文件。应限制权限并审阅差异，正式交付前运行项目自己的检查；更高用量及团队管理需按当前个人或企业方案核对。涉及部署、密钥和生产数据的步骤应单独核实，避免把本地成功等同于线上可用。"
+    },
+    "en": {
+      "use": "Build and verify agent-assisted development tasks using Google’s app, CLI, IDE and browser-capable workflows. Open the relevant repository, describe the expected behavior and provide project conventions and acceptance checks. Review the proposed changes, run the project’s actual tests and inspect the resulting behavior. Keep a reversible version and handle larger changes as separate verifiable tasks.",
+      "pros": "Build and verify agent-assisted development tasks using Google’s app, CLI, IDE and browser-capable workflows. Repository context helps connect explanations, edits and command execution to the actual code instead of isolated snippets. Clear error logs and test commands can reduce repeated setup explanations. Iterating on a concrete diff makes it easier to evaluate whether a change respects the existing architecture and fixes the intended behavior without losing unrelated functionality. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Generated code can contain logic errors, unsafe dependencies or untested edge cases. Tool permissions and credentials constrain what the agent can actually do. Successful commands do not prove every real user flow works, so inspect diffs and validate deployment separately. Included subscription allowances, external APIs, bring-your-own keys and hosted compute may follow different billing rules. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "个人免费入口有基础额度，Google AI 付费方案提供更高用量；企业方案与计算资源另有权益和计费规则。",
+      "en": "Individual free access has a baseline allowance; paid Google AI and enterprise plans provide different limits and entitlements.",
+      "url": "https://antigravity.google/pricing/",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://antigravity.google/favicon.svg",
+    "iconIdentitySource": "https://antigravity.google/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "Devin",
+    "url": "https://devin.ai/",
+    "publisher": "Cognition",
+    "market": "international",
+    "group": "coding",
+    "summaryZh": "面向软件开发任务的 AI 智能体，可在工作环境中阅读项目、实施修改并执行检查，适合把明确的软件问题交给助手推进到可审查的代码成果。",
+    "summaryEn": "Delegate bounded software tasks to an agent that works in a development environment and returns code changes for review.",
+    "zh": {
+      "use": "给 Devin 一个边界清楚的开发任务，例如修复可复现的问题、调整现有功能或处理一组重复修改。提供仓库访问、环境说明与验收条件后，查看计划和执行记录，再审查提交的改动与测试。对于较大的需求，宜先拆成几个能独立验证的步骤，逐步确认结果。",
+      "pros": "适合需要较长执行过程、同时又希望保留审查入口的开发工作，可以把资料阅读、编码和检查放在同一任务上下文中。给出复现步骤与可靠测试时，较容易判断修改是否解决了实际问题。围绕代码差异继续反馈，也能让讨论从笼统描述进入具体实现，减少重复介绍项目背景与文件位置的操作。保存变更记录也有助于审查、回退和后续维护，避免只保留生成后的文件。",
+      "cons": "仓库授权、依赖安装和服务凭据会影响执行范围，智能体未必能独立完成需要人工确认的环境步骤。代码正确性、性能与安全性仍由项目审核和实际测试决定，不能把生成提交当作自动通过审查。免费计划只覆盖有限使用，付费方案按当前额度与计算规则提供更多能力；复杂任务和多次尝试可能增加实际消耗。涉及部署、密钥和生产数据的步骤应单独核实，避免把本地成功等同于线上可用。"
+    },
+    "en": {
+      "use": "Delegate bounded software tasks to an agent that works in a development environment and returns code changes for review. Open the relevant repository, describe the expected behavior and provide project conventions and acceptance checks. Review the proposed changes, run the project’s actual tests and inspect the resulting behavior. Keep a reversible version and handle larger changes as separate verifiable tasks.",
+      "pros": "Delegate bounded software tasks to an agent that works in a development environment and returns code changes for review. Repository context helps connect explanations, edits and command execution to the actual code instead of isolated snippets. Clear error logs and test commands can reduce repeated setup explanations. Iterating on a concrete diff makes it easier to evaluate whether a change respects the existing architecture and fixes the intended behavior without losing unrelated functionality. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Generated code can contain logic errors, unsafe dependencies or untested edge cases. Tool permissions and credentials constrain what the agent can actually do. Successful commands do not prove every real user flow works, so inspect diffs and validate deployment separately. Included subscription allowances, external APIs, bring-your-own keys and hosted compute may follow different billing rules. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "当前定价页有有限用量的免费计划；Pro、Max、Teams 等付费计划提供更高额度，实际任务消耗依当前规则计算。",
+      "en": "A limited free plan is listed; paid Pro, Max and Teams plans provide higher allowances under current task-usage rules.",
+      "url": "https://devin.ai/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://devin.ai/favicon.svg",
+    "iconIdentitySource": "https://devin.ai/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "Qoder",
+    "url": "https://qoder.com/",
+    "publisher": "Qoder",
+    "market": "international",
+    "group": "coding",
+    "summaryZh": "以智能体协作和代码库理解为核心的开发工具，提供代码补全、对话与任务执行入口，可用于解释工程结构、修改功能和推进较完整的编码任务。",
+    "summaryEn": "Use agent-assisted development, code completion and repository context to explain and modify software projects.",
+    "zh": {
+      "use": "打开已有工程后，先说明要理解的模块、需要修复的现象或预期新增行为，再让 Qoder 结合代码上下文给出实现。可按实际可用入口使用补全、对话和任务模式，并检查生成差异。对于跨文件改动，应提供运行命令和约束，逐步核对对其他模块的影响。",
+      "pros": "将快速补全与较长任务结合，适合在同一工程内反复解释、编写和修改代码的用户。围绕项目上下文提出要求，通常更容易获得与现有文件结构相符的草稿；任务模式也便于把多个步骤集中组织。清晰的项目说明、错误日志和验收条件能够减少反复描述，让后续审查落在具体差异与测试结果上。保存变更记录也有助于审查、回退和后续维护，避免只保留生成后的文件。",
+      "cons": "代码库上下文并不保证助手理解所有业务条件，生成修改仍需审查测试、依赖和运行行为。不同模型与任务模式可能消耗不同额度，免费基础能力、试用奖励和持续付费计划也应分开看。此条目指向 Qoder 国际产品入口，账户与地区权益应按官网核对；不要把自带密钥产生的外部模型费用误认为包含在免费功能里。涉及部署、密钥和生产数据的步骤应单独核实，避免把本地成功等同于线上可用。"
+    },
+    "en": {
+      "use": "Use agent-assisted development, code completion and repository context to explain and modify software projects. Open the relevant repository, describe the expected behavior and provide project conventions and acceptance checks. Review the proposed changes, run the project’s actual tests and inspect the resulting behavior. Keep a reversible version and handle larger changes as separate verifiable tasks.",
+      "pros": "Use agent-assisted development, code completion and repository context to explain and modify software projects. Repository context helps connect explanations, edits and command execution to the actual code instead of isolated snippets. Clear error logs and test commands can reduce repeated setup explanations. Iterating on a concrete diff makes it easier to evaluate whether a change respects the existing architecture and fixes the intended behavior without losing unrelated functionality. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Generated code can contain logic errors, unsafe dependencies or untested edge cases. Tool permissions and credentials constrain what the agent can actually do. Successful commands do not prove every real user flow works, so inspect diffs and validate deployment separately. Included subscription allowances, external APIs, bring-your-own keys and hosted compute may follow different billing rules. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "免费计划包含有限基础能力，Pro 试用与奖励积分有期限；持续高级用量和补充积分依付费方案，自带密钥的模型费用另算。",
+      "en": "Free access has limited base capabilities; Pro trials expire, paid plans and top-ups extend usage, and external keys can incur separate provider charges.",
+      "url": "https://docs.qoder.com/account/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://qoder.com/favIcon.svg",
+    "iconIdentitySource": "https://qoder.com/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "CodeBuddy",
+    "url": "https://www.codebuddy.cn/",
+    "publisher": "Tencent 腾讯",
+    "market": "domestic",
+    "group": "coding",
+    "summaryZh": "腾讯的 AI 编程工具，提供工程内对话、代码生成与智能体开发入口，适合在现有项目中解释代码、修复问题并逐步完成跨文件功能修改。",
+    "summaryEn": "Use Tencent’s China-edition coding assistant for repository-aware explanations, code changes and agent development tasks.",
+    "zh": {
+      "use": "在 IDE 或受支持的开发入口打开项目，说明预期行为、现有问题和验收方式，再让 CodeBuddy 阅读上下文并实施修改。可以围绕日志、差异和测试继续对话，逐步修正实现。开始较大任务前应明确允许访问的文件和工具，避免只凭一段生成说明判断代码已经可用。",
+      "pros": "工程上下文、代码生成和任务执行放在同一开发流程中，适合已有项目需要持续迭代的人。把实际报错、文件位置与测试命令提供给助手，能够减少反复描述环境的操作。国内官网与账户说明也便于核对本地使用方式；围绕具体代码差异继续反馈，通常比反复索要整段全新代码更有利于保持项目结构一致。保存变更记录也有助于审查、回退和后续维护，避免只保留生成后的文件。",
+      "cons": "生成实现可能遗漏业务边界、依赖约束或项目安全要求，工具执行权限也不等于对所有文件都可以随意修改。应检查变更范围和测试结果，再决定是否提交上线。国内版的免费体验点数、会员方案与国际版不同，当前账户的部分点数会与 WorkBuddy 共享；请核对同一账户实际权益，避免把产品切换理解成必须重复购买订阅。涉及部署、密钥和生产数据的步骤应单独核实，避免把本地成功等同于线上可用。"
+    },
+    "en": {
+      "use": "Use Tencent’s China-edition coding assistant for repository-aware explanations, code changes and agent development tasks. Open the relevant repository, describe the expected behavior and provide project conventions and acceptance checks. Review the proposed changes, run the project’s actual tests and inspect the resulting behavior. Keep a reversible version and handle larger changes as separate verifiable tasks.",
+      "pros": "Use Tencent’s China-edition coding assistant for repository-aware explanations, code changes and agent development tasks. Repository context helps connect explanations, edits and command execution to the actual code instead of isolated snippets. Clear error logs and test commands can reduce repeated setup explanations. Iterating on a concrete diff makes it easier to evaluate whether a change respects the existing architecture and fixes the intended behavior without losing unrelated functionality. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Generated code can contain logic errors, unsafe dependencies or untested edge cases. Tool permissions and credentials constrain what the agent can actually do. Successful commands do not prove every real user flow works, so inspect diffs and validate deployment separately. Included subscription allowances, external APIs, bring-your-own keys and hosted compute may follow different billing rules. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "国内版提供月度免费体验点数，更多用量和会员权益需付费；部分点数与同账户 WorkBuddy 共享，国际版规则不同。",
+      "en": "The China edition includes monthly free experience points and paid tiers; some points are shared with WorkBuddy on the same account, unlike the international edition.",
+      "url": "https://www.codebuddy.cn/docs/ide/Account/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://download.codebuddy.cn/web/website/c3e784ac2eb7d9ce0dfade72df9b02c0905f8a71/assets/logo.svg",
+    "iconIdentitySource": "https://www.codebuddy.cn/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "Kiro",
+    "url": "https://kiro.dev/",
+    "publisher": "Amazon Web Services",
+    "market": "international",
+    "group": "coding",
+    "summaryZh": "以规格驱动开发为特色的 AI 编程工具，可把需求整理为设计与执行任务，再围绕代码库推进实现，适合希望保留需求和实现对应关系的项目。",
+    "summaryEn": "Plan software with specifications, designs and implementation tasks, then use an agent to build and verify the project changes.",
+    "zh": {
+      "use": "先把要实现的行为、使用条件和验收要求写清，再利用 Kiro 的规格与任务流程整理设计、拆分步骤并生成代码。对已有工程，可以从一个具体问题或模块开始检查。执行后需要回看需求是否被完整覆盖，并运行真实项目的检查，而不是只以任务清单勾选完成为准。",
+      "pros": "规格、设计和任务之间的对应关系有助于把较模糊需求变成可讨论的实施步骤，适合需要持续维护工程说明的团队。围绕同一份规格逐步修改，也方便检查后续代码是否偏离最初要求。对于功能较多的项目，可以先确认结构再实现细节，减少在大量生成代码之后才发现需求理解不一致的返工。保存变更记录也有助于审查、回退和后续维护，避免只保留生成后的文件。",
+      "cons": "规格由 AI 生成时也可能遗漏条件，文档写得完整不代表实现正确。仍需结合现有代码、数据和测试审查每个步骤，自动执行工具前也要确认权限与影响范围。免费计划的月度积分有限，较长任务、付费方案与补充积分按当前规则计费；团队是否适合采用规格流程，应结合维护成本和已有开发习惯判断。涉及部署、密钥和生产数据的步骤应单独核实，避免把本地成功等同于线上可用。"
+    },
+    "en": {
+      "use": "Plan software with specifications, designs and implementation tasks, then use an agent to build and verify the project changes. Open the relevant repository, describe the expected behavior and provide project conventions and acceptance checks. Review the proposed changes, run the project’s actual tests and inspect the resulting behavior. Keep a reversible version and handle larger changes as separate verifiable tasks.",
+      "pros": "Plan software with specifications, designs and implementation tasks, then use an agent to build and verify the project changes. Repository context helps connect explanations, edits and command execution to the actual code instead of isolated snippets. Clear error logs and test commands can reduce repeated setup explanations. Iterating on a concrete diff makes it easier to evaluate whether a change respects the existing architecture and fixes the intended behavior without losing unrelated functionality. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Generated code can contain logic errors, unsafe dependencies or untested edge cases. Tool permissions and credentials constrain what the agent can actually do. Successful commands do not prove every real user flow works, so inspect diffs and validate deployment separately. Included subscription allowances, external APIs, bring-your-own keys and hosted compute may follow different billing rules. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "免费计划有月度积分额度；更高用量、相应模型及补充积分按 Pro 等付费方案和当前规则提供。",
+      "en": "A free plan includes monthly credits; higher allowances and additional credits follow the applicable paid-plan rules.",
+      "url": "https://kiro.dev/pricing/",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://kiro.dev/icon.svg?fe599162bb293ea0",
+    "iconIdentitySource": "https://kiro.dev/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "Amp",
+    "url": "https://ampcode.com/",
+    "publisher": "Amp",
+    "market": "international",
+    "group": "coding",
+    "summaryZh": "面向真实代码库的编程智能体，提供客户端与可托管的执行环境，用于阅读工程、编辑文件、调用工具和推进需要连续上下文的软件开发任务。",
+    "summaryEn": "Inspect and change repositories with a coding agent, choosing client, model credentials and hosted or self-managed execution.",
+    "zh": {
+      "use": "在受支持的客户端中打开项目，描述要完成的行为、已有约束和检查方式，再让 Amp 读取相关代码并推进修改。对于需要云端执行的任务，应先确认托管环境与模型凭据设置。每轮修改后查看差异和命令结果，明确哪些部分经过运行验证，哪些仍需手动测试。",
+      "pros": "围绕工程上下文组织多步开发任务，适合希望把代码阅读、修改和工具执行放在同一流程的人。客户端与执行环境可以按工作方式配置，便于在已有开发习惯中引入智能体。清晰的任务边界和测试命令有助于检查产出，也能把后续反馈集中在具体行为与代码差异上，减少反复从头描述同一个问题的操作。保存变更记录也有助于审查、回退和后续维护，避免只保留生成后的文件。",
+      "cons": "免费客户端或自托管选项不代表模型计算、外部服务和托管执行都免费，自带密钥同样可能产生供应商账单。任务能力受环境权限、凭据和依赖影响，生成代码仍可能存在逻辑错误或不兼容实现。应审查差异与工具操作，保留可回退版本，并通过项目自己的检查确认结果；付费用量和托管资源需按当前定价分别核对。涉及部署、密钥和生产数据的步骤应单独核实，避免把本地成功等同于线上可用。"
+    },
+    "en": {
+      "use": "Inspect and change repositories with a coding agent, choosing client, model credentials and hosted or self-managed execution. Open the relevant repository, describe the expected behavior and provide project conventions and acceptance checks. Review the proposed changes, run the project’s actual tests and inspect the resulting behavior. Keep a reversible version and handle larger changes as separate verifiable tasks.",
+      "pros": "Inspect and change repositories with a coding agent, choosing client, model credentials and hosted or self-managed execution. Repository context helps connect explanations, edits and command execution to the actual code instead of isolated snippets. Clear error logs and test commands can reduce repeated setup explanations. Iterating on a concrete diff makes it easier to evaluate whether a change respects the existing architecture and fixes the intended behavior without losing unrelated functionality. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Generated code can contain logic errors, unsafe dependencies or untested edge cases. Tool permissions and credentials constrain what the agent can actually do. Successful commands do not prove every real user flow works, so inspect diffs and validate deployment separately. Included subscription allowances, external APIs, bring-your-own keys and hosted compute may follow different billing rules. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "Hobby 客户端与自托管选择可免费使用，但模型密钥、第三方服务及托管 Orbs 可能计费；付费计划包含对应积分和资源。",
+      "en": "The Hobby client and self-hosting options can be free, but model providers and hosted Orbs may cost extra; paid plans include specified credits and resources.",
+      "url": "https://ampcode.com/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://ampcode.com/favicon.svg?v=2",
+    "iconIdentitySource": "https://ampcode.com/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "Elicit",
+    "url": "https://elicit.com/",
+    "publisher": "Elicit",
+    "market": "international",
+    "group": "research",
+    "summaryZh": "用于学术研究的 AI 工具，可检索论文、汇总研究信息并按问题提取证据表格，适合文献初筛、比较研究方法与组织综述材料。",
+    "summaryEn": "Find research papers, extract structured evidence and compare studies while retaining links to the original literature.",
+    "zh": {
+      "use": "从一个明确研究问题开始查找论文，再比较研究对象、方法、结果和局限。可让 Elicit 协助整理摘要与证据表，逐步筛选值得阅读全文的文献。对于系统性工作，应先设定纳入标准和检索范围，并记录人工确认结果，避免把自动汇总当成已经完成的正式综述。",
+      "pros": "论文发现、问答与结构化提取集中在研究流程中，适合需要比较多篇研究而不是只读一段摘要的人。统一字段便于发现不同论文在哪些条件下能够对照，也能帮助整理后续阅读顺序。先查看原文和引用，再继续提取数据，有助于把关注点放在方法、样本和证据差异上，减少单纯按标题判断研究价值的情况。记录检索问题、筛选条件和阅读过程，也便于后续更新与他人复查。",
+      "cons": "检索覆盖、全文可访问性和自动提取准确率都有限制，表格中的数字、样本条件和结论需要回到论文核对。缺少结果并不代表没有相关研究，综述仍应补充专业数据库与人工筛选。免费与付费计划在研究智能体用量、导出和系统综述功能上不同；涉及学术、医疗或政策判断时，不能将 AI 总结直接当作已评审的证据结论。保留原始文献和筛选记录，有助于发现自动提取过程中遗漏的限定条件。"
+    },
+    "en": {
+      "use": "Find research papers, extract structured evidence and compare studies while retaining links to the original literature. Define the research question, date range and inclusion criteria. Use the tool to find and organize relevant material, then read the original sources and record which claims each source actually supports. Keep extraction fields consistent so studies can be compared on appropriate terms.",
+      "pros": "Find research papers, extract structured evidence and compare studies while retaining links to the original literature. Helps establish a reading order and organize evidence across multiple documents. Structured questions and tables make differences in populations, methods and limitations easier to notice. The value comes from directing subsequent reading and recording checkable references, not from treating a polished summary as an independently verified research conclusion. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Coverage, full-text access and document parsing can limit the evidence retrieved. Check numbers, citations, methods and eligibility criteria in the original papers; an absent result does not establish that no relevant study exists. Free and paid tiers may differ in agent credits, exports and extraction capacity. Academic or professional conclusions still require human evaluation of the evidence. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "Basic 提供免费检索和有限研究智能体用量；更高研究额度、结构化提取、导出及系统综述等按 Plus、Pro 等付费方案提供。",
+      "en": "Basic includes free search and limited agent usage; higher research allowances, extraction, exports and systematic-review workflows depend on paid plans.",
+      "url": "https://elicit.com/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://framerusercontent.com/images/GWXKVhGBLC34aTLlmLIMsRVb4.png",
+    "iconIdentitySource": "https://elicit.com/",
+    "iconWidth": 180,
+    "iconHeight": 180
+  },
+  {
+    "name": "Consensus",
+    "url": "https://consensus.app/",
+    "publisher": "Consensus NLP",
+    "market": "international",
+    "group": "research",
+    "summaryZh": "围绕研究问题检索科学论文并提供基于文献的 AI 回答，适合先了解一个问题有哪些研究支持，再继续查看出处、研究条件与证据分歧。",
+    "summaryEn": "Search scientific literature and compare evidence-backed answers with direct paths to the supporting papers.",
+    "zh": {
+      "use": "把问题写成能够对应研究证据的表述，再用 Consensus 查找相关论文、阅读摘要和比较研究结论。可以先获得领域概览，再挑选关键文献深入阅读全文。对于存在争议的问题，应同时查看支持与不支持的研究，并关注时间、样本和方法是否能够放在一起比较。",
+      "pros": "以论文为主要检索对象，有助于把普通网页搜索中的观点讨论与研究证据分开。回答旁的出处便于继续阅读原始材料，适合研究入门和寻找检索关键词。围绕同一问题比较不同结果，也能帮助发现结论是否依赖特定人群或实验条件，让后续阅读有更明确的方向，而不是只记住一句看似确定的概括。记录检索问题、筛选条件和阅读过程，也便于后续更新与他人复查。",
+      "cons": "摘要与自动综合可能遗漏研究局限，检索到多篇相关论文也不等于已经建立可靠因果关系。文献覆盖、全文权限和更新速度会影响答案，应核对原始结论与研究质量。免费搜索和高级智能体、数据提取及更高用量属于不同权限范围；用于论文、专业决策或公开传播前，需要人工审核引用是否真正支持所写的每项说法。保留原始文献和筛选记录，有助于发现自动提取过程中遗漏的限定条件。"
+    },
+    "en": {
+      "use": "Search scientific literature and compare evidence-backed answers with direct paths to the supporting papers. Define the research question, date range and inclusion criteria. Use the tool to find and organize relevant material, then read the original sources and record which claims each source actually supports. Keep extraction fields consistent so studies can be compared on appropriate terms.",
+      "pros": "Search scientific literature and compare evidence-backed answers with direct paths to the supporting papers. Helps establish a reading order and organize evidence across multiple documents. Structured questions and tables make differences in populations, methods and limitations easier to notice. The value comes from directing subsequent reading and recording checkable references, not from treating a polished summary as an independently verified research conclusion. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Coverage, full-text access and document parsing can limit the evidence retrieved. Check numbers, citations, methods and eligibility criteria in the original papers; an absent result does not establish that no relevant study exists. Free and paid tiers may differ in agent credits, exports and extraction capacity. Academic or professional conclusions still require human evaluation of the evidence. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "免费计划提供基础检索及有限高级使用；Pro、Deep 等付费方案提供更多智能体、提取与研究额度，额外用量另按启用规则计算。",
+      "en": "Free access includes basic search and limited advanced usage; paid plans extend agent and extraction capacity, with optional extra-usage billing where enabled.",
+      "url": "https://help.consensus.app/en/articles/10087865-subscription-plans",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://consensus.app/favicon.svg",
+    "iconIdentitySource": "https://consensus.app/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "SciSpace",
+    "url": "https://scispace.com/",
+    "publisher": "PubGenius Inc.",
+    "market": "international",
+    "group": "research",
+    "summaryZh": "面向论文阅读与学术研究的 AI 平台，结合 PDF 问答、文献检索、研究智能体和写作辅助，适合解释难点、组织阅读材料并梳理研究线索。",
+    "summaryEn": "Read and discuss papers, search literature and run research-agent tasks while checking the original PDFs and citations.",
+    "zh": {
+      "use": "上传允许处理的论文或直接检索研究主题，围绕概念、方法和结论进行提问，再回到原文确认。对于多篇材料，可以利用文献工具与智能体组织比较问题、提取信息并形成阅读提纲。应事先说明研究范围和需要输出的字段，让生成内容便于逐项核对和继续补充。",
+      "pros": "论文阅读与研究工具集中在一个入口，适合遇到术语、公式说明或长文档时获得解释线索。围绕同一材料继续追问，便于逐步澄清上下文；不同工具也可以按任务复杂程度选择，避免把简单改写和多步骤研究混在一起。保留原文出处和人工阅读记录，有助于把助手产出转化为可继续检查的研究笔记。记录检索问题、筛选条件和阅读过程，也便于后续更新与他人复查。",
+      "cons": "扫描质量、文档解析和全文权限都会影响回答，AI 可能误读表格、公式或引用关系。研究智能体与其他写作工具的计费规则不同，免费积分用完不一定表示全部工具都不能使用，但也不应把套餐宣传理解为所有任务无限免费。文献筛选、数据提取和学术写作仍须人工审阅，尤其要核对原始出处、样本与结论是否匹配。保留原始文献和筛选记录，有助于发现自动提取过程中遗漏的限定条件。"
+    },
+    "en": {
+      "use": "Read and discuss papers, search literature and run research-agent tasks while checking the original PDFs and citations. Define the research question, date range and inclusion criteria. Use the tool to find and organize relevant material, then read the original sources and record which claims each source actually supports. Keep extraction fields consistent so studies can be compared on appropriate terms.",
+      "pros": "Read and discuss papers, search literature and run research-agent tasks while checking the original PDFs and citations. Helps establish a reading order and organize evidence across multiple documents. Structured questions and tables make differences in populations, methods and limitations easier to notice. The value comes from directing subsequent reading and recording checkable references, not from treating a polished summary as an independently verified research conclusion. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Coverage, full-text access and document parsing can limit the evidence retrieved. Check numbers, citations, methods and eligibility criteria in the original papers; an absent result does not establish that no relevant study exists. Free and paid tiers may differ in agent credits, exports and extraction capacity. Academic or professional conclusions still require human evaluation of the evidence. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "免费方案有有限研究智能体积分；Premium、Advanced、Max 等付费方案增加额度，智能体积分与其他写作、阅读工具权限应分别查看。",
+      "en": "Free accounts have limited research-agent credits; paid tiers add credits. Agent usage and other writing or reading tools follow different entitlement rules.",
+      "url": "https://scispace.com/help/en/articles/14686067-my-credits-got-consumed-too-fast-what-happened",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/c6/c8/afc6c8ff-1f02-d305-88ed-d02a2adbaa16/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+    "iconIdentitySource": "https://apps.apple.com/us/app/scispace/id6742434138?uo=4",
+    "iconWidth": 512,
+    "iconHeight": 512
+  },
+  {
+    "name": "AskYourPDF",
+    "url": "https://askyourpdf.com/",
+    "publisher": "AskYourPDF",
+    "market": "international",
+    "group": "research",
+    "summaryZh": "围绕上传的 PDF 与其他文档进行 AI 问答，可用于提取要点、解释段落和寻找资料线索，适合需要带着具体问题阅读长文件的用户。",
+    "summaryEn": "Ask focused questions about uploaded documents, extract useful passages and build reading notes while verifying the source text.",
+    "zh": {
+      "use": "上传有权处理的文档后，先提出一个范围明确的问题，再让 AskYourPDF 帮助定位相关内容、解释术语或整理摘要。适合报告、课程资料和说明文件的辅助阅读。回答后应打开对应段落确认上下文；对多个文件的比较，也应明确各自版本和需要对照的字段。",
+      "pros": "将提问与文档内容关联，适合不希望只获得整篇笼统摘要、而是要快速找到具体信息的人。可以围绕同一材料连续追问，逐步形成自己的阅读笔记，减少反复手工查找关键词的步骤。对于较长说明与研究报告，明确列出关注的问题，也便于检查助手是否回答了全部条件并决定哪些部分还需仔细阅读。记录检索问题、筛选条件和阅读过程，也便于后续更新与他人复查。",
+      "cons": "文档解析可能受页数、文件格式、扫描质量和套餐限制影响，图片、复杂表格及脚注不一定能完整提取。回答流畅不等于来自正确页码，应核对引用、数字和原文条件。免费方案与付费方案的文档额度和功能有差别，上传前还应确认资料能否交由第三方处理；重要合同、学术或专业结论不能只依据自动摘要作出判断。保留原始文献和筛选记录，有助于发现自动提取过程中遗漏的限定条件。"
+    },
+    "en": {
+      "use": "Ask focused questions about uploaded documents, extract useful passages and build reading notes while verifying the source text. Define the research question, date range and inclusion criteria. Use the tool to find and organize relevant material, then read the original sources and record which claims each source actually supports. Keep extraction fields consistent so studies can be compared on appropriate terms.",
+      "pros": "Ask focused questions about uploaded documents, extract useful passages and build reading notes while verifying the source text. Helps establish a reading order and organize evidence across multiple documents. Structured questions and tables make differences in populations, methods and limitations easier to notice. The value comes from directing subsequent reading and recording checkable references, not from treating a polished summary as an independently verified research conclusion. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Coverage, full-text access and document parsing can limit the evidence retrieved. Check numbers, citations, methods and eligibility criteria in the original papers; an absent result does not establish that no relevant study exists. Free and paid tiers may differ in agent credits, exports and extraction capacity. Academic or professional conclusions still require human evaluation of the evidence. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "有受文档数量、页数及提问额度限制的免费计划；更多文档处理、更高用量与高级功能按付费方案提供。",
+      "en": "A free plan has document, page and question limits; paid plans provide greater document capacity, usage and advanced features.",
+      "url": "https://askyourpdf.com/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/4b/9f/cf4b9f3a-41c3-0f8c-ca0f-4e70d0275925/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "iconIdentitySource": "https://apps.apple.com/us/app/askyourpdf-pdf-ai-assistant/id6462732878?uo=4",
+    "iconWidth": 512,
+    "iconHeight": 512
+  },
+  {
+    "name": "Granola",
+    "url": "https://www.granola.ai/",
+    "publisher": "Granola",
+    "market": "international",
+    "group": "meeting",
+    "summaryZh": "面向会议记录的 AI 笔记工具，将自己的简记与会议内容整理成结构化摘要和后续事项，适合希望专注讨论、会后再完善记录的个人与团队。",
+    "summaryEn": "Combine personal notes with meeting content to produce structured summaries, decisions and follow-up actions.",
+    "zh": {
+      "use": "在支持的设备与会议场景中使用 Granola 记录讨论，可先记下关键点，再结合会议内容整理摘要、决定与待办。适合项目沟通、访谈和工作例会。会后应核对姓名、日期与责任人，再决定哪些内容分享给同事，避免把自动提取的待办直接视为大家已经确认的承诺。",
+      "pros": "个人简记与会议内容能够互相补充，适合不希望在讨论中持续手打完整纪要的人。结构化摘要便于回看决定、行动项和仍待回答的问题，也有助于统一团队后续沟通的基础。对于连续会议，围绕已有笔记继续查找上下文，可以减少反复回忆细节的时间，让参与者把更多精力放在核对关键结论而不是重写记录。保留经过核对的记录版本，也能帮助下一次讨论延续已经确认的事项。",
+      "cons": "语音清晰度、多人重叠讲话和专有名词会影响识别，摘要也可能混淆讨论建议与正式决定。使用前应确认会议记录权限与适用的数据规则，分享前逐项检查敏感内容。免费方案的历史与用量有限，更长保留、团队集成和管理功能按付费计划提供；重要事项仍须让相关人员确认，不能把自动纪要当作完整无误的会议证明。最终纪要应由相关人员确认，尤其要区分讨论中的建议与已经同意的行动。"
+    },
+    "en": {
+      "use": "Combine personal notes with meeting content to produce structured summaries, decisions and follow-up actions. Check supported devices, languages and recording permissions first. Capture or import the permitted discussion, then review the transcript, summary and action items against the original conversation. Confirm names, dates and owners before sharing notes with the people involved.",
+      "pros": "Combine personal notes with meeting content to produce structured summaries, decisions and follow-up actions. Turns lengthy spoken information into material that is easier to search and review. A structured draft can reduce repetitive note taking and help identify decisions and follow-up questions. The most useful workflow combines the assistant’s output with participants’ corrections, retaining enough original context to distinguish suggestions from agreed commitments. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Noise, accents, overlapping speech and unfamiliar terminology can cause transcription errors. Summaries can lose conditions or attribute an action to the wrong person. Confirm consent and access rules and review sensitive material before sharing it. Platform features, retention and included minutes or words differ by plan; a trial does not mean all recording and storage remain free. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "Basic 有免费笔记与受限历史记录；更长历史、团队集成和企业管理等由 Business、Enterprise 等付费方案提供。",
+      "en": "Basic offers free notes with limited history; paid plans add longer retention, integrations and organizational controls.",
+      "url": "https://www.granola.ai/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://www.granola.ai/favicon/favicon.svg",
+    "iconIdentitySource": "https://www.granola.ai/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "Otter.ai",
+    "url": "https://otter.ai/",
+    "publisher": "Otter.ai, Inc.",
+    "market": "international",
+    "group": "meeting",
+    "summaryZh": "提供会议语音转写、可检索记录和 AI 摘要，可围绕支持的会议与音频场景整理讨论内容、提取行动项，适合会后回顾与团队协作。",
+    "summaryEn": "Transcribe supported meetings and audio, search the record and review AI summaries and action items with the original context.",
+    "zh": {
+      "use": "在支持的语言和会议环境中录制或导入允许处理的音频，让 Otter 转写文字并整理会议要点。会后可以按关键词查找内容、修正姓名与术语，再汇总决定和后续任务。对于访谈或课程，应保留原始音频对照，明确哪些内容是逐字记录，哪些属于自动生成的概括。",
+      "pros": "语音转成可搜索文字，适合需要回查具体表述和整理较长会议的人。摘要与行动项能够帮助快速建立阅读顺序，逐字记录则便于继续追溯上下文。围绕同一会议进行修正与分享，也有助于减少多人各自整理出不同版本的纪要；对于经常开会的团队，可以把更多时间用于确认决定与执行责任。保留经过核对的记录版本，也能帮助下一次讨论延续已经确认的事项。",
+      "cons": "支持语言、音频质量、多人打断和说话人识别会影响转写效果，AI 摘要还可能遗漏否定或条件。应确认所有参与者的记录要求，并在分享前核对人名、数字和行动项。免费版的月度分钟、单次时长和文件导入次数有限，付费套餐提供更高额度；可搜索记录不等于永久存档，应核对实际保留与导出权限。最终纪要应由相关人员确认，尤其要区分讨论中的建议与已经同意的行动。"
+    },
+    "en": {
+      "use": "Transcribe supported meetings and audio, search the record and review AI summaries and action items with the original context. Check supported devices, languages and recording permissions first. Capture or import the permitted discussion, then review the transcript, summary and action items against the original conversation. Confirm names, dates and owners before sharing notes with the people involved.",
+      "pros": "Transcribe supported meetings and audio, search the record and review AI summaries and action items with the original context. Turns lengthy spoken information into material that is easier to search and review. A structured draft can reduce repetitive note taking and help identify decisions and follow-up questions. The most useful workflow combines the assistant’s output with participants’ corrections, retaining enough original context to distinguish suggestions from agreed commitments. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Noise, accents, overlapping speech and unfamiliar terminology can cause transcription errors. Summaries can lose conditions or attribute an action to the wrong person. Confirm consent and access rules and review sensitive material before sharing it. Platform features, retention and included minutes or words differ by plan; a trial does not mean all recording and storage remain free. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "Basic 有免费月度转写额度、单次时长与导入次数限制；更高分钟数、导入与协作能力依 Pro、Business 等付费方案提供。",
+      "en": "Basic includes limited monthly transcription, recording length and file imports; paid plans extend minutes, imports and collaboration.",
+      "url": "https://otter.ai/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/9a/61/269a61ed-1143-c30a-9c30-2999d2459a20/otter-logo-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "iconIdentitySource": "https://apps.apple.com/us/app/otter-transcribe-voice-notes/id1276437113?uo=4",
+    "iconWidth": 512,
+    "iconHeight": 512
+  },
+  {
+    "name": "Wispr Flow",
+    "url": "https://wisprflow.ai/",
+    "publisher": "Wispr AI",
+    "market": "international",
+    "group": "meeting",
+    "summaryZh": "以语音输入为核心的 AI 工具，可将口述整理为适合当前应用的文字，并提供部分会议笔记功能，适合用说话方式起草消息、文档和工作记录。",
+    "summaryEn": "Dictate into supported applications and refine spoken ideas into editable text, with meeting-note features depending on platform.",
+    "zh": {
+      "use": "在支持的设备上选择输入位置，口述要写的内容，再检查 Flow 生成的文字并继续编辑。适合起草邮件、聊天消息和较长说明，也可按平台支持情况使用笔记功能。表达姓名、数字或专业词时应说清上下文，提交前仍要逐字确认，避免整理过程中改变原本想表达的意思。",
+      "pros": "能把自然口述转换为较整洁的文字，适合打字较慢、需要快速形成初稿或经常在不同应用中输入的人。保留用户的表达意图并减少口头停顿，有助于从想法走到可修改文本。按具体应用检查语气与排版，也方便在正式发送前继续调整；对于长段说明，可以先口述结构再逐步补充细节，减少从空白开始的阻力。保留经过核对的记录版本，也能帮助下一次讨论延续已经确认的事项。",
+      "cons": "语音识别会受环境噪声、口音和术语影响，自动整理可能误改语气、数字或专有名词，因此不能省略发送前审阅。不同平台支持的口述与会议功能并不完全相同，不能把某一设备功能视为全部设备都有。免费周额度、试用和付费方案需分别核对；涉及他人谈话或敏感工作材料时，还应确认记录与传输权限。最终纪要应由相关人员确认，尤其要区分讨论中的建议与已经同意的行动。"
+    },
+    "en": {
+      "use": "Dictate into supported applications and refine spoken ideas into editable text, with meeting-note features depending on platform. Check supported devices, languages and recording permissions first. Capture or import the permitted discussion, then review the transcript, summary and action items against the original conversation. Confirm names, dates and owners before sharing notes with the people involved.",
+      "pros": "Dictate into supported applications and refine spoken ideas into editable text, with meeting-note features depending on platform. Turns lengthy spoken information into material that is easier to search and review. A structured draft can reduce repetitive note taking and help identify decisions and follow-up questions. The most useful workflow combines the assistant’s output with participants’ corrections, retaining enough original context to distinguish suggestions from agreed commitments. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Noise, accents, overlapping speech and unfamiliar terminology can cause transcription errors. Summaries can lose conditions or attribute an action to the wrong person. Confirm consent and access rules and review sensitive material before sharing it. Platform features, retention and included minutes or words differ by plan; a trial does not mean all recording and storage remain free. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "免费计划有每周口述字数等限制，会议笔记也有单独额度；Pro 等付费计划提供更高用量，具体功能随平台不同。",
+      "en": "The free plan has weekly dictation limits and separate meeting allowances; paid plans extend usage, with features varying by platform.",
+      "url": "https://wisprflow.ai/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://cdn.prod.website-files.com/682f84b3838c89f8ff7667db/68d27d1a8a10f417b5644527_flow-wc-v2.png",
+    "iconIdentitySource": "https://wisprflow.ai/",
+    "iconWidth": 256,
+    "iconHeight": 256
+  },
+  {
+    "name": "Krisp",
+    "url": "https://krisp.ai/",
+    "publisher": "Krisp Technologies",
+    "market": "international",
+    "group": "meeting",
+    "summaryZh": "面向线上沟通的 AI 音频与会议工具，结合背景降噪、转写、会议笔记和部分口音相关功能，适合希望改善通话清晰度并整理讨论记录的用户。",
+    "summaryEn": "Improve supported calls with noise cancellation and organize meeting transcripts, summaries and follow-up notes.",
+    "zh": {
+      "use": "在支持的设备和会议软件中配置 Krisp 音频入口，先检查麦克风、扬声器与降噪效果，再按需要使用转写和会议笔记。适合远程会议、访谈与工作沟通。记录结束后应核对人名、数字、讨论结论和后续事项，必要时回听原始音频，不要只保留未经检查的自动摘要。",
+      "pros": "降噪与会后记录放在同一套工具中，适合环境声音较多、同时需要整理会议内容的用户。先试听处理效果，有助于在会议前发现设备配置问题；转写和摘要则便于把较长讨论整理成可检索记录。按工作场景选择音频功能与笔记功能，可以减少同时维护多个独立工具的操作，并让会后检查有统一入口。保留经过核对的记录版本，也能帮助下一次讨论延续已经确认的事项。",
+      "cons": "降噪与口音处理效果依声音条件和设备而异，过度处理也可能影响语音细节；转写和摘要并不保证准确。应尊重参与者的记录要求，分享前检查敏感信息和责任归属。当前官方提供限时免费试用及 Core 等付费计划，不能把旧版本的免费额度当成现在的长期权益；不同计划在存储、管理和口音功能上也有区别。最终纪要应由相关人员确认，尤其要区分讨论中的建议与已经同意的行动。"
+    },
+    "en": {
+      "use": "Improve supported calls with noise cancellation and organize meeting transcripts, summaries and follow-up notes. Check supported devices, languages and recording permissions first. Capture or import the permitted discussion, then review the transcript, summary and action items against the original conversation. Confirm names, dates and owners before sharing notes with the people involved.",
+      "pros": "Improve supported calls with noise cancellation and organize meeting transcripts, summaries and follow-up notes. Turns lengthy spoken information into material that is easier to search and review. A structured draft can reduce repetitive note taking and help identify decisions and follow-up questions. The most useful workflow combines the assistant’s output with participants’ corrections, retaining enough original context to distinguish suggestions from agreed commitments. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Noise, accents, overlapping speech and unfamiliar terminology can cause transcription errors. Summaries can lose conditions or attribute an action to the wrong person. Confirm consent and access rules and review sensitive material before sharing it. Platform features, retention and included minutes or words differ by plan; a trial does not mean all recording and storage remain free. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "paid",
+      "zh": "当前官方提供限时免费试用；持续使用 Core、Advanced 等功能需订阅，不能把试用或旧版免费额度当作永久免费方案。",
+      "en": "The current service offers a time-limited free trial followed by paid Core, Advanced or enterprise plans; older free allowances should not be assumed.",
+      "url": "https://krisp.ai/pricing/",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://krisp.ai/wp-content/themes/krisp-v4/imgs/img_logo_main.svg",
+    "iconIdentitySource": "https://krisp.ai/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "阶跃AI",
+    "url": "https://www.stepfun.com/",
+    "publisher": "上海阶跃星辰智能科技股份有限公司",
+    "market": "domestic",
+    "group": "assistant",
+    "summaryZh": "阶跃星辰面向日常与工作任务的 AI 助手，结合中文对话、资料理解和当前提供的桌面或云端任务能力，可用于内容整理、写作与执行型工作流。",
+    "summaryEn": "Use StepFun’s Chinese assistant for conversation, document understanding and supported desktop or cloud task workflows.",
+    "zh": {
+      "use": "说明需要处理的问题、已有资料与最终交付要求，让阶跃 AI 先理解任务，再按当前支持的对话和工具能力推进。适合中文问答、内容梳理与工作材料处理；对于执行型任务，应先确认设备与账户权限，再分阶段检查步骤和结果，确保没有遗漏最初提出的条件。",
+      "pros": "中文交互有助于把模糊需求逐步说清，资料解释与任务工具也能减少反复搬运内容的操作。对需要持续修改的草稿或工作流，可以先提供样例和验收方式，再围绕实际结果继续追问。把任务拆成可检查阶段，有助于发现理解偏差并及时修正，也更容易明确哪些内容来自已有材料，哪些属于助手生成的建议。建议先处理一小段内容，再决定是否扩展到整份材料或更多网页。",
+      "cons": "不同版本、设备与账户可用的任务能力并不一致，自动执行还会受登录验证、文件权限和外部网站限制影响。新用户试用和奖励积分有适用条件，不能理解为永久不限量免费。生成文字、识别内容与执行结果仍需核对，特别是重要资料、账户操作和工作交付；是否可上传文件与允许助手执行哪些动作，应先按实际场景确认。涉及重要判断时，应保留原始材料和核对过程，不要只保存最终一句回答。"
+    },
+    "en": {
+      "use": "Use StepFun’s Chinese assistant for conversation, document understanding and supported desktop or cloud task workflows. Provide the relevant passage, document or task context, then request a focused explanation, summary or draft. Compare the response with the original material and continue refining the wording and scope before using it in a real message or document.",
+      "pros": "Use StepFun’s Chinese assistant for conversation, document understanding and supported desktop or cloud task workflows. Combines related reading and writing steps so that you can keep working with the same context. It is most useful when you can explain the audience, format and purpose and judge the result yourself. Working on selected passages makes omissions easier to spot than requesting one broad summary of everything. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Models can misread context or produce plausible but inaccurate statements. Webpage extraction, scanned documents and complex tables may lose information. Review citations, names and numbers, and check what data you may upload. Free allowances, advanced models and file tools can have separate limits; an aggregator subscription does not automatically include a provider’s independent subscription. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "paid",
+      "zh": "当前官方协议列有付费订阅及积分规则，新用户可有条件获得试用奖励；试用有期限，不能视为永久免费额度。",
+      "en": "Current official terms specify subscriptions and credits; new-user trials or rewards have conditions and do not establish permanent free access.",
+      "url": "https://chat.stepfun.com/subscription/agreement-privacy-policy",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://www.stepfun.com/step_favicon.svg",
+    "iconIdentitySource": "https://www.stepfun.com/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "iFlow CLI",
+    "url": "https://platform.iflow.cn/",
+    "publisher": "心流 iFlow",
+    "market": "domestic",
+    "group": "coding",
+    "summaryZh": "心流提供的命令行 AI 智能体，面向代码开发、文件处理与资料研究，可通过自然语言调用支持的模型和工具，适合愿意在终端中组织任务的用户。",
+    "summaryEn": "Run natural-language coding, file-management and research tasks through iFlow’s command-line agent and supported tools.",
+    "zh": {
+      "use": "在命令行环境中安装和配置 iFlow CLI，打开允许操作的工作目录，再说明要理解、修改或整理的内容。可用于代码分析、调试、文件管理和资料研究等任务。执行前应查看工具权限与依赖，执行后检查文件差异、命令结果及最终输出，让每一步都有可以核对的依据。",
+      "pros": "自然语言任务和终端工具结合，适合已有命令行习惯、希望在真实文件与项目中使用助手的人。可以围绕同一目录保留任务上下文，减少把大量代码复制到网页聊天框的操作。按任务接入支持的模型与工具，也便于处理重复文件工作；如果预先提供命令和验收条件，后续检查就能更明确地区分生成建议与实际执行结果。保存变更记录也有助于审查、回退和后续维护，避免只保留生成后的文件。",
+      "cons": "终端工具可能修改文件或运行命令，使用者需要理解目录、依赖与权限，不能把自然语言入口当作可以忽略操作影响的保证。生成代码与研究结论仍需检查，网络和模型可用性也会影响任务。官方当前将此 CLI 的模型市场与使用入口标为免费，不代表其他心流产品、第三方工具或外部 API 全部免费，也不能据此保证未来政策不变。涉及部署、密钥和生产数据的步骤应单独核实，避免把本地成功等同于线上可用。"
+    },
+    "en": {
+      "use": "Run natural-language coding, file-management and research tasks through iFlow’s command-line agent and supported tools. Open the relevant repository, describe the expected behavior and provide project conventions and acceptance checks. Review the proposed changes, run the project’s actual tests and inspect the resulting behavior. Keep a reversible version and handle larger changes as separate verifiable tasks.",
+      "pros": "Run natural-language coding, file-management and research tasks through iFlow’s command-line agent and supported tools. Repository context helps connect explanations, edits and command execution to the actual code instead of isolated snippets. Clear error logs and test commands can reduce repeated setup explanations. Iterating on a concrete diff makes it easier to evaluate whether a change respects the existing architecture and fixes the intended behavior without losing unrelated functionality. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Generated code can contain logic errors, unsafe dependencies or untested edge cases. Tool permissions and credentials constrain what the agent can actually do. Successful commands do not prove every real user flow works, so inspect diffs and validate deployment separately. Included subscription allowances, external APIs, bring-your-own keys and hosted compute may follow different billing rules. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "free",
+      "zh": "官方当前将此 CLI 的模型市场与使用入口标为免费；此结论只涵盖所列 CLI 服务，第三方工具、独立 API 或其他心流产品费用另算。",
+      "en": "The official site currently labels this CLI and its model marketplace as free. Separate APIs, third-party tools and other iFlow products are outside that scope.",
+      "url": "https://platform.iflow.cn/indexbackup",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://img.alicdn.com/imgextra/i3/O1CN01xW6E191OTOlht5PNg_!!6000000001706-55-tps-50-50.svg",
+    "iconIdentitySource": "https://platform.iflow.cn/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  },
+  {
+    "name": "秒哒",
+    "url": "https://www.miaoda.cn/",
+    "publisher": "Baidu 百度",
+    "market": "domestic",
+    "group": "coding",
+    "summaryZh": "百度的无代码 AI 应用开发平台，可用自然语言描述需求并迭代生成应用，适合制作业务表单、互动页面和原型，再继续检查数据与发布配置。",
+    "summaryEn": "Build and refine applications from natural-language requirements, then verify their data rules, interactions and publishing configuration.",
+    "zh": {
+      "use": "用文字描述应用要面向谁、包含哪些页面、需要保存什么数据，再让秒哒生成可体验的初稿。可以根据运行效果继续调整界面、流程和内容，适合验证想法与制作业务工具。正式发布前应逐项检查登录、数据权限和移动端行为，确认实际功能覆盖需求中的每一条条件。",
+      "pros": "以自然语言进入应用搭建，适合希望先看原型再逐步完善、又没有完整开发经验的用户。界面和流程可以在实际运行结果上继续修改，便于发现最初没有说清的字段与交互。把需求拆成页面、数据和操作规则后，也更容易与协作者讨论，减少只停留在静态效果图、却没有验证真实使用路径的情况。保存变更记录也有助于审查、回退和后续维护，避免只保留生成后的文件。",
+      "cons": "生成页面能打开不等于应用已经适合正式业务使用，登录、数据库权限、异常处理和外部接口仍需验证。复杂业务可能超出无代码工具能够稳定覆盖的范围。免费积分、会员用量及发布资源有不同规则，托管、数据库和第三方服务也可能另收费；小程序或其他渠道发布还受账号资质与审核要求影响，不能默认生成后即可无条件上线。涉及部署、密钥和生产数据的步骤应单独核实，避免把本地成功等同于线上可用。"
+    },
+    "en": {
+      "use": "Build and refine applications from natural-language requirements, then verify their data rules, interactions and publishing configuration. Open the relevant repository, describe the expected behavior and provide project conventions and acceptance checks. Review the proposed changes, run the project’s actual tests and inspect the resulting behavior. Keep a reversible version and handle larger changes as separate verifiable tasks.",
+      "pros": "Build and refine applications from natural-language requirements, then verify their data rules, interactions and publishing configuration. Repository context helps connect explanations, edits and command execution to the actual code instead of isolated snippets. Clear error logs and test commands can reduce repeated setup explanations. Iterating on a concrete diff makes it easier to evaluate whether a change respects the existing architecture and fixes the intended behavior without losing unrelated functionality. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Generated code can contain logic errors, unsafe dependencies or untested edge cases. Tool permissions and credentials constrain what the agent can actually do. Successful commands do not prove every real user flow works, so inspect diffs and validate deployment separately. Included subscription allowances, external APIs, bring-your-own keys and hosted compute may follow different billing rules. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "有免费版本及有限积分，标准、高级、团队等会员提供更多额度；模型调用、发布资源与外部服务的消耗需分别核对。",
+      "en": "A free edition includes limited credits; paid memberships extend usage, while model calls, hosting resources and external services can have separate costs.",
+      "url": "https://cloud.baidu.com/doc/MIAODA/s/qmw0f3ap6",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/23/96/b5239625-137b-323e-f937-a180723f3067/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "iconIdentitySource": "https://apps.apple.com/cn/app/%E7%A7%92%E5%93%92/id6761372351?uo=4",
+    "iconWidth": 512,
+    "iconHeight": 512
+  },
+  {
+    "name": "通义万相",
+    "url": "https://tongyi.aliyun.com/wan/",
+    "publisher": "Alibaba 阿里云",
+    "market": "domestic",
+    "group": "image",
+    "summaryZh": "阿里提供的 AI 图像与视频创作入口，可从文字或参考图片生成视觉内容，并按当前模型支持情况进行视频制作与编辑，适合概念探索和创意素材初稿。",
+    "summaryEn": "Generate and revise images and videos from prompts and reference material through Alibaba’s Wan creative service.",
+    "zh": {
+      "use": "先说明画面主体、风格与使用场景，再选择文字或参考图等当前支持的输入方式生成图片与视频。可以根据结果继续调整构图、动作和镜头要求，挑选适合继续制作的素材。正式使用前应检查文字、人物细节、画面连续性与音画关系，并确认输出格式符合后续编辑需要。",
+      "pros": "图像与视频创作集中在同一入口，适合从静态想法逐步探索动态表达的人。参考素材和提示词可以共同约束结果，便于比较不同构图与风格。对分镜草稿、创意提案和视觉方向讨论，可以先低成本验证大致效果，再决定是否进入更复杂制作；围绕具体问题逐轮修改，比一次堆入很多不相关要求更容易判断变化。保存提示词和选中的版本，方便后续比较与继续修改。",
+      "cons": "生成结果可能出现人物不一致、文字变形、动作异常或镜头衔接问题，不能把短片生成视为已经完成剪辑与专业审片。可用模型、时长、清晰度和并发量受版本与会员权益影响。免费档和灵感值规则应与付费会员及阿里云 API 分开看；上传参考素材和公开传播前还应确认使用权，商业用途不能只依据界面中能下载就作出判断。重要成片还需人工编辑与审片，不能省略对细节和连续性的检查。"
+    },
+    "en": {
+      "use": "Generate and revise images and videos from prompts and reference material through Alibaba’s Wan creative service. Describe the subject, style and intended use, and supply only reference material you are allowed to process. Compare generated variations, refine one issue at a time and inspect the output at its delivery resolution before taking it into further editing.",
+      "pros": "Generate and revise images and videos from prompts and reference material through Alibaba’s Wan creative service. Useful for exploring compositions and visual directions before committing to a full production process. Reference-guided iterations can make it easier to compare ideas and discuss a draft with collaborators. Keep the source prompt and selected versions so that changes in detail, framing and motion can be reviewed rather than judged only from a thumbnail. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Generated images and video can contain malformed text, inconsistent characters and unnatural motion. Review rights to reference material and the current commercial-use terms, and check exported resolution and continuity. Model availability, duration and concurrency depend on the edition and allowance. Consumer credits, memberships and a developer API have different costs and should not be conflated. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "partial",
+      "zh": "官方网页区分免费档与会员，生成额度、灵感值、清晰度和并发权益不同；会员订阅与阿里云 API 计费应分开查看。",
+      "en": "The official web service distinguishes free access from memberships with different credits and generation rights; Alibaba Cloud API billing is separate.",
+      "url": "https://tongyi.aliyun.com/wan/pricing",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://img.alicdn.com/imgextra/i3/O1CN018daRqb1owsJTEiSqR_!!6000000005290-2-tps-190-72.png",
+    "iconIdentitySource": "https://tongyi.aliyun.com/wan/pricing",
+    "iconWidth": 190,
+    "iconHeight": 72
+  },
+  {
+    "name": "AutoGLM",
+    "url": "https://autoglm.zhipuai.cn/",
+    "publisher": "智谱华章",
+    "market": "domestic",
+    "group": "workflow",
+    "summaryZh": "智谱提供的 AI 任务与研究助手，当前网页入口围绕深度研究、资料整理和视频内容转写生成报告，适合把多处信息梳理成便于检查的工作材料。",
+    "summaryEn": "Research topics, organize sources and prepare reviewable reports using the capabilities offered by Zhipu’s current AutoGLM web service.",
+    "zh": {
+      "use": "给出研究主题、需要回答的问题和资料范围，让当前 AutoGLM 网页工具帮助查找、整理并形成报告。也可以按页面提供的入口处理视频内容与转写。开始时应说明数据时间和引用要求，完成后逐段核对来源、重要数字与未解决的问题，避免只看到长报告就认为内容已经充分。",
+      "pros": "研究与内容整理能够围绕一个目标组织，适合需要从零建立资料框架的人。先明确问题和范围，可以让报告结构更贴近实际用途；视频转写等入口也便于把不同形式的信息纳入阅读流程。围绕已有报告继续补充问题，有助于发现证据不足的部分，并把后续人工查证集中在关键结论和原始出处上，减少盲目翻找材料的时间。明确安排检查节点和交付格式，也便于在任务进行中及时纠正方向。",
+      "cons": "当前网页服务、手机智能体研究项目和独立语音产品不是完全相同的产品范围，不能把其中一项功能直接套到全部 AutoGLM 条目上。免费功能与赠送积分会受页面规则限制，超出范围的权益需另行确认。报告可能出现引用错误、过时资料和没有充分证据的结论，重要判断应回到原文复核，上传的视频与文件也须具备相应处理权限。涉及外部操作时，尤其应先确认收件对象、修改范围与是否可以撤回。"
+    },
+    "en": {
+      "use": "Research topics, organize sources and prepare reviewable reports using the capabilities offered by Zhipu’s current AutoGLM web service. Define the goal, permitted sources, deadline and expected deliverable before starting. Review the execution history and intermediate output, then refine the task in small steps instead of assuming the first generated result has completed every requirement.",
+      "pros": "Research topics, organize sources and prepare reviewable reports using the capabilities offered by Zhipu’s current AutoGLM web service. Useful when a task spans several searches, applications or rounds of revision. Keeping the background and output together can reduce repetitive copying and make it easier to review progress against the original goal. Specify acceptance criteria and inspect the actual artifact, not just the assistant’s completion message. Before adopting it for a repeated workflow, try a representative task with known inputs and compare the output against your requirements. Preserve the editable source or execution record so corrections can be reviewed and the result can be updated later.",
+      "cons": "Connected accounts, authentication challenges and changing websites can interrupt execution. Check permissions before allowing external actions, and verify sources, dates, figures and final artifacts yourself. Usage limits, service eligibility and billing depend on the current account and edition; trial access is not a promise of permanent unrestricted use. Account editions, regional eligibility and commercial terms can change independently of the product name. Check the linked official source for the exact service you plan to use, and distinguish a temporary trial from recurring free access. Review real output and permissions before relying on an automated completion message."
+    },
+    "pricing": {
+      "status": "free",
+      "zh": "当前官网明确标注深度研究、视频转写等免费入口，并有新用户积分；此标记仅指已公开的免费网页功能，不代表所有相关产品和无限任务都免费。",
+      "en": "The current official page marks research and video-transcription entry points as free with new-user credits. This applies only to those web features, not unlimited usage or every related product.",
+      "url": "https://autoglm.zhipuai.cn/",
+      "scope": "named-service-edition",
+      "checkedDate": "2026-12-12"
+    },
+    "iconSource": "https://autoglm.zhipuai.cn/favicon.svg?t=20250809",
+    "iconIdentitySource": "https://autoglm.zhipuai.cn/",
+    "iconWidth": "vector",
+    "iconHeight": "vector"
+  }
+]
